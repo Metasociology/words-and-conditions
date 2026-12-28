@@ -8,6 +8,16 @@
 
 [Words & Conditions](README.md) · [연구 질문](INDEX.md)
 
+<a name="perspective-ko"></a>
+
+### 연구자의 관점과 연구 근거의 구분
+
+연구자의 경험과 직관은 질문의 출발점이 될 수 있다. 연구자와 연구를 돕는 AI 사이의 개인적인 대화와 그 대화에서 언급한 민감한 사례는 비공개로 보관하며, 연구 가설을 뒷받침하는 증거로 사용하지 않는다. Git에서는 `.gitignore`의 `private/` 규칙으로 비공개 작업 기록을 추적 대상에서 제외한다. 이 설정만으로 연구의 객관성이나 자료의 보안이 보장되지는 않는다.
+
+독자가 연구자의 선택이 결론에 미친 영향을 검토할 수 있도록 연구 질문과 가설, 개념의 정의와 조작화, 근거 문헌과 자료의 선정 기준, 분석 방법과 주요 결정의 이유, 반례와 수정 내역 및 한계, 공개할 수 있는 검증 코드와 검토 결과를 기록한다. AI의 연구 기여는 제공사·도구·모델·추론 수준·역할·검토 범위와 함께 공개한다.
+
+OpenAI Codex `gpt-6.3-astra` · 고문의 한국어 일반 원칙 제안(`ultra`) · 다섯 언어 편집과 자체검사(`high`) · 이번 문서 변경의 독립 검토(`ultra`) · 검증과 게시 총괄(`medium`)
+
 ### 2026-12-28 · 연구 계획
 
 연구자는 심리학과 사회학의 지식을 바탕으로, 인간을 연구하는 AI가 어떤 근거와 전제로 판단했는지 다른 연구자도 검사할 수 있도록 하는 목표를 정했다. 향후 wom으로 표현 가능한 규칙과 경험적 대조 또는 해석이 필요한 부분을 구분할 예정이다.
@@ -33,6 +43,16 @@
 ## English · Research record
 
 [Words & Conditions](README.en.md) · [Research questions](INDEX.en.md)
+
+<a name="perspective-en"></a>
+
+### Distinguishing the researcher’s perspective from research evidence
+
+A researcher’s experience and intuition can inspire research questions. Private conversations between the researcher and the AI assisting with the research, along with sensitive cases mentioned in those conversations, remain private and are excluded as evidence for research hypotheses. The `private/` rule in `.gitignore` excludes private working records from Git tracking. This setting alone guarantees neither research objectivity nor data security.
+
+To help readers assess how the researcher’s choices influenced the conclusions, we document the research questions and hypotheses, how concepts are defined and operationalized, the criteria for selecting literature and data, the analytical methods and reasons for key decisions, counterexamples, revisions and limitations, and any verification code and review results that can be made public. We disclose AI contributions along with the provider, tool, model, reasoning effort, role and scope of review.
+
+OpenAI Codex `gpt-6.3-astra` · Adviser’s proposal for the general principles in Korean (`ultra`) · Editing and self-checks in five languages (`high`) · Independent review of these documentation changes (`ultra`) · Coordination of verification and publication (`medium`)
 
 ### 2026-12-28 · Research plan
 
@@ -60,6 +80,16 @@ Independent review of this change (`ultra`) · Verification and publication (`me
 
 [Words & Conditions](README.ja.md) · [研究上の問い](INDEX.ja.md)
 
+<a name="perspective-ja"></a>
+
+### 研究者の視点と研究上の根拠の区別
+
+研究者の経験や直観は、研究上の問いの出発点になり得る。研究者と研究を支援するAIとの私的な対話や、そこで言及された機微に触れる事例は非公開で保管し、研究仮説を裏付ける証拠には用いない。Gitでは、`.gitignore` の `private/` 規則で非公開の作業記録を追跡対象から除外する。この設定だけで研究の客観性やデータの安全性が保証されるわけではない。
+
+研究者の選択が結論に与えた影響を読者が検討できるよう、研究上の問いと仮説、概念の定義と操作化、根拠とする文献と資料の選定基準、分析方法と主要な決定の理由、反例、修正履歴、限界、公開可能な検証コードと検討結果を記録する。AIの研究への貢献は、提供元、ツール、モデル、推論レベル、役割、検討範囲とともに公開する。
+
+OpenAI Codex `gpt-6.3-astra` · 助言担当による一般原則の韓国語案の作成（`ultra`）・五つの言語版の編集と自己点検（`high`）・今回の文書変更の独立レビュー（`ultra`）・検証と公開の統括（`medium`）
+
 ### 2026-12-28 · 研究計画
 
 研究者が掲げた目標は、心理学と社会学の知見に基づき、人間を研究するAIの判断の根拠と前提を第三者が検証できるようにすることである。今後、womで表現できる規則と、経験的検証や解釈を要する判断を区別する。
@@ -86,6 +116,16 @@ Independent review of this change (`ultra`) · Verification and publication (`me
 
 [Words & Conditions](README.es.md) · [Preguntas de investigación](INDEX.es.md)
 
+<a name="perspective-es"></a>
+
+### Distinción entre la perspectiva de quien investiga y la evidencia científica
+
+La experiencia y la intuición de quien investiga pueden dar origen a preguntas de investigación. Las conversaciones privadas con la IA que asiste en la investigación y los casos sensibles mencionados en ellas se conservan de forma confidencial y no se utilizan como evidencia a favor de las hipótesis. La regla `private/` de `.gitignore` excluye los registros privados de trabajo del seguimiento de Git. Esta configuración por sí sola no garantiza la objetividad de la investigación ni la seguridad de los datos.
+
+Para que se pueda examinar cómo influyeron en las conclusiones las decisiones de quien investiga, se documentan las preguntas e hipótesis, la definición y operacionalización de los conceptos, los criterios de selección de la bibliografía y los datos, los métodos de análisis y los motivos de las decisiones principales, los contraejemplos, el historial de modificaciones y las limitaciones, así como el código de verificación y los resultados de la revisión que puedan publicarse. Se hacen públicas las contribuciones de la IA y se especifican el proveedor, la herramienta, el modelo, el nivel de razonamiento, la función y el alcance de la revisión.
+
+OpenAI Codex `gpt-6.3-astra` · Asesoramiento y propuesta de principios generales en coreano (`ultra`) · Edición y comprobación propia en cinco idiomas (`high`) · Revisión independiente de estos cambios en la documentación (`ultra`) · Coordinación de la verificación y la publicación (`medium`)
+
 ### 2026-12-28 · Plan de investigación
 
 El objetivo que fijó la persona responsable de la investigación es aprovechar los conocimientos de la psicología y la sociología para que se puedan examinar las pruebas y los supuestos en que se basan los juicios de la IA al estudiar a los seres humanos. Se distinguirán las reglas que puedan expresarse en wom de los juicios que requieren contrastación empírica o interpretación.
@@ -111,6 +151,16 @@ Revisión independiente de los cambios (`ultra`) · Verificación y publicación
 ## Português (Brasil) · Registro da pesquisa
 
 [Words & Conditions](README.pt-BR.md) · [Perguntas de pesquisa](INDEX.pt-BR.md)
+
+<a name="perspective-pt-br"></a>
+
+### Distinção entre a perspectiva de quem pesquisa e as evidências da pesquisa
+
+A experiência e a intuição de quem pesquisa podem dar origem a perguntas de pesquisa. As conversas privadas com a IA que auxilia na pesquisa e os casos sensíveis mencionados nessas conversas são mantidos em sigilo e não são usados como evidência em favor das hipóteses. A regra `private/` do arquivo `.gitignore` exclui os registros privados de trabalho do rastreamento pelo Git. Essa configuração, por si só, não garante a objetividade da pesquisa nem a segurança dos dados.
+
+Para que os leitores possam avaliar como as escolhas de quem pesquisa influenciaram as conclusões, registramos as perguntas e hipóteses, a definição e a operacionalização dos conceitos, os critérios de seleção da literatura e dos dados, os métodos de análise e os motivos das principais decisões, os contraexemplos, o histórico de alterações, as limitações, o código de verificação e os resultados de revisão que podem ser divulgados. Divulgamos as contribuições da IA com a identificação do fornecedor, da ferramenta, do modelo, do nível de raciocínio, da função e do escopo da revisão.
+
+OpenAI Codex `gpt-6.3-astra` · Assessoria e proposta dos princípios gerais em coreano (`ultra`) · Edição e autoverificação em cinco idiomas (`high`) · Revisão independente destas alterações na documentação (`ultra`) · Coordenação da verificação e da publicação (`medium`)
 
 ### 2026-12-28 · Plano de pesquisa
 

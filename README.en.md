@@ -14,7 +14,7 @@ The scope spans oral testimony, law and institutions, literary and religious tex
 
 ## Research plan
 
-[Principles for analyzing intuitive judgments](RESEARCH.md#principles-en)
+[Principles for analyzing intuitive judgments](RESEARCH.md#principles-en) · [Distinguishing the researcher’s perspective from research evidence](RESEARCH.md#perspective-en)
 
 Our first question asks how to distinguish changes in what speakers say to different audiences from changes in what they later recall. The public materials describe questions and review procedures. No empirical findings have yet completed source verification and review.
 
