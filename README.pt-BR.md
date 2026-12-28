@@ -14,6 +14,8 @@ O estudo abrange relatos e tradições orais, textos jurídicos e institucionais
 
 ## Plano de pesquisa
 
+[Princípios para analisar julgamentos intuitivos](RESEARCH.md#principles-pt-br)
+
 A primeira pergunta é como distinguir as mudanças no que se diz a diferentes públicos das mudanças no que a pessoa que falou recorda mais tarde. Os materiais públicos apresentam as perguntas e os procedimentos de avaliação. Ainda não há resultados empíricos conferidos nas fontes originais e revisados.
 
 - [Q01 · Responsabilidade, punição e comunidade](INDEX.pt-BR.md#q01)

@@ -14,6 +14,8 @@ El estudio abarca testimonios y tradiciones orales, textos jurídicos e instituc
 
 ## Plan de investigación
 
+[Principios para analizar los juicios intuitivos](RESEARCH.md#principles-es)
+
 La primera pregunta es cómo distinguir los cambios en lo que se dice ante distintos públicos de los cambios en lo que después recuerda quien habló. Los materiales publicados presentan las preguntas y los procedimientos de evaluación. Todavía no hay resultados empíricos cotejados con las fuentes originales y revisados.
 
 - [Q01 · Responsabilidad, castigo y comunidad](INDEX.es.md#q01)
