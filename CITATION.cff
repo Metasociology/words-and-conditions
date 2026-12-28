@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Cite the revision used and include its commit identifier."
+title: "Words & Conditions — What Do Humans Say, and Under What Conditions?"
+type: software
+authors:
+  - name: "Words & Conditions contributors"
+repository-code: "https://github.com/Metasociology/words-and-conditions"
+license: Apache-2.0
+keywords:
+  - sociology
+  - social psychology
+  - language
+  - source criticism

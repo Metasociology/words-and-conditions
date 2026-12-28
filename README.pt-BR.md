@@ -1,0 +1,39 @@
+# Words & Conditions
+
+[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+
+## O que dizem os seres humanos e em que condições?
+
+*Mecanismos psicológicos e ambientes sociais que moldam a expressão linguística*
+
+Quem fala ou escreve, a quem se dirige, onde e em que condições? Conhecendo essas condições, até que ponto podemos explicar a ação humana e a mudança social a partir das palavras que ficaram registradas?
+
+O estudo abrange relatos e tradições orais, textos jurídicos e institucionais, obras literárias, escritos religiosos, narrativas históricas, jornalismo e interações on-line ao longo da história da humanidade. Partimos da hipótese de que os mecanismos psicológicos de quem se expressa e as condições do ambiente atuam em conjunto na formação do que se diz e se escreve.
+
+[Perguntas de pesquisa](INDEX.pt-BR.md) · [Registro da pesquisa](RESEARCH.md#pt-br) · [Como contribuir](CONTRIBUTING.md#pt-br) · [Como citar](CITATION.cff) · [Licenças](LICENSING.md#pt-br)
+
+## Plano de pesquisa
+
+A primeira pergunta é como distinguir as mudanças no que se diz a diferentes públicos das mudanças no que a pessoa que falou recorda mais tarde. Os materiais públicos apresentam as perguntas e os procedimentos de avaliação. Ainda não há resultados empíricos conferidos nas fontes originais e revisados.
+
+- [Q01 · Responsabilidade, punição e comunidade](INDEX.pt-BR.md#q01)
+- [Q02 · Interações entre grupos](INDEX.pt-BR.md#q02)
+- [Q03 · Avaliação de enunciados e prioridades morais](INDEX.pt-BR.md#q03)
+
+## Verificações
+
+```sh
+python -I -B tools/check_public.py
+```
+
+A verificação local abrange os links entre os documentos nos cinco idiomas, os identificadores das perguntas e o formato do registro de evidências. A precisão das traduções e a validade das hipóteses exigem avaliação separada.
+
+[documents.tsv](documents.tsv) · [questions.tsv](questions.tsv) · [evidence.tsv](evidence.tsv)
+
+## Projetos relacionados
+
+[wom-research](https://github.com/Metasociology/wom-research/blob/main/README.pt-BR.md) · [wom](https://github.com/Metasociology/wom/blob/main/README.pt-BR.md) · [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.pt-BR.md)
+
+## Registro da pesquisa
+
+A pessoa responsável pela pesquisa escolheu o nome e a orientação do estudo. O OpenAI Codex `gpt-6.3-astra` (`ultra`) elaborou e verificou a documentação inicial em cinco idiomas, o índice e o código de verificação. Outra sessão com a mesma configuração sugeriu nomes em inglês. A revisão das traduções por pessoas está pendente. Uma sessão separada do OpenAI Codex `gpt-6.3-astra` (`ultra`) revisou os documentos e os procedimentos de verificação da versão inicial proposta para publicação.

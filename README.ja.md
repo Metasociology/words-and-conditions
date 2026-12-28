@@ -1,0 +1,39 @@
+# Words & Conditions
+
+[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+
+## 人はどのような条件のもとで何を語るのか
+
+*言語表現に作用する心理的メカニズムと社会環境*
+
+誰が、誰に向けて、どこで、どのような条件のもとで語り、書くのか。その条件を知ることで、残された言葉から人びとの行為や社会の変化をどこまで説明できるだろうか。
+
+人類の歴史を通じて、口承や証言、法や制度に関する記録、文学作品、宗教文献、歴史叙述、報道、オンライン上のやり取りを対象とする。表現する人の心理的メカニズムと表現の場を取り巻く環境が、ともに発言や記述を形づくるという仮説から出発する。
+
+[研究上の問い](INDEX.ja.md) · [研究記録](RESEARCH.md#ja) · [貢献の手引き](CONTRIBUTING.md#ja) · [引用方法](CITATION.cff) · [利用条件](LICENSING.md#ja)
+
+## 研究計画
+
+最初に、聞き手によって語り方が変わることと、話し手が後に思い出す内容が変わることをどう区別できるかを問う。現段階で公開しているのは研究上の問いと検証手順である。原典との照合と検討を終えた実証結果はまだない。
+
+- [Q01 · 責任・処罰・共同体](INDEX.ja.md#q01)
+- [Q02 · 集団間の相互作用](INDEX.ja.md#q02)
+- [Q03 · 発言の評価と道徳的価値の優先順位](INDEX.ja.md#q03)
+
+## 検査
+
+```sh
+python -I -B tools/check_public.py
+```
+
+ローカル検査では五つの言語版の文書間リンク、問いのID、根拠一覧の形式を確認する。訳文の正確さや仮説の妥当性は別途検討を要する。
+
+[documents.tsv](documents.tsv) · [questions.tsv](questions.tsv) · [evidence.tsv](evidence.tsv)
+
+## 関連プロジェクト
+
+[wom-research](https://github.com/Metasociology/wom-research/blob/main/README.ja.md) · [wom](https://github.com/Metasociology/wom/blob/main/README.ja.md) · [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.ja.md)
+
+## 研究記録
+
+研究者が名称と研究方針を決定した。OpenAI Codex `gpt-6.3-astra`（`ultra`）が初版の文書と五つの言語版、索引、検査コードを作成し、自己点検を行った。同じ設定の補助セッションが英語名の候補を提案した。翻訳は人による校閲を受けていない。 別のOpenAI Codex `gpt-6.3-astra`（`ultra`）セッションが初回公開候補の文書と検査手順を点検した。

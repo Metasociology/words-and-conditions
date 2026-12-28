@@ -1,0 +1,35 @@
+# Perguntas de pesquisa
+
+[한국어](INDEX.md) · [English](INDEX.en.md) · [日本語](INDEX.ja.md) · [Español](INDEX.es.md) · [Português (Brasil)](INDEX.pt-BR.md)
+
+[Words & Conditions](README.pt-BR.md) · [Registro da pesquisa](RESEARCH.md#pt-br)
+
+Estas três perguntas surgiram de preocupações com a sociedade contemporânea. A extensão de uma explicação a outros períodos ou ambientes exige evidências específicas. Outras perguntas poderão ser incorporadas.
+
+<a name="q01"></a>
+
+## Q01 · Responsabilidade, punição e comunidade
+
+Como se registram a responsabilidade por um ato, a capacidade de resistir a sanções, a punição recebida e as contribuições para a comunidade? Como esses registros afetam avaliações posteriores? Investigamos se, diante de responsabilidades equivalentes, a capacidade de resistir a sanções afeta o registro da punição.
+
+<a name="q02"></a>
+
+## Q02 · Interações entre grupos
+
+Quem agiu, a quem se dirigiu a ação e como a outra parte reagiu? Como terceiros descrevem a relação e que diferenças se perdem nesses relatos?
+
+<a name="q03"></a>
+
+## Q03 · Avaliação de enunciados e prioridades morais
+
+Como a qualidade das evidências, a credibilidade de quem fala, o tom e a prioridade atribuída a diferentes valores morais influenciam o julgamento? Distinguimos a avaliação dos fatos da justificação moral.
+
+## Mensuração e interpretação
+
+Distinguimos o contexto em que a pessoa se expressou, os processos de registro e transmissão e as ações posteriores. Documentamos quem se expressou, de que posição e para quem, quem registrou e editou o material e quais são as lacunas do registro. O conteúdo de uma fala, por si só, não permite determinar a motivação.
+
+## Fontes e evidências
+
+Para cada afirmação, indicamos a edição e a localização na fonte, a unidade de observação, as condições de comparação, os resultados, as explicações alternativas e os limites. Verificamos se as fontes se baseiam nos mesmos dados. Se as evidências forem insuficientes, explicitamos o motivo e suspendemos o juízo.
+
+[questions.tsv](questions.tsv) · [evidence.tsv](evidence.tsv) · [Como contribuir](CONTRIBUTING.md#pt-br)

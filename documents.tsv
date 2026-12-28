@@ -1,0 +1,6 @@
+id	ko	en	ja	es	pt-br
+readme	README.md	README.en.md	README.ja.md	README.es.md	README.pt-BR.md
+index	INDEX.md	INDEX.en.md	INDEX.ja.md	INDEX.es.md	INDEX.pt-BR.md
+research	RESEARCH.md#ko	RESEARCH.md#en	RESEARCH.md#ja	RESEARCH.md#es	RESEARCH.md#pt-br
+contributing	CONTRIBUTING.md#ko	CONTRIBUTING.md#en	CONTRIBUTING.md#ja	CONTRIBUTING.md#es	CONTRIBUTING.md#pt-br
+licensing	LICENSING.md#ko	LICENSING.md#en	LICENSING.md#ja	LICENSING.md#es	LICENSING.md#pt-br
