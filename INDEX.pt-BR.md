@@ -4,7 +4,7 @@
 
 [Words & Conditions](README.pt-BR.md) · [Registro da pesquisa](RESEARCH.md#pt-br)
 
-Estas três perguntas surgiram de preocupações com a sociedade contemporânea. A extensão de uma explicação a outros períodos ou ambientes exige evidências específicas. Outras perguntas poderão ser incorporadas.
+As três perguntas iniciais (Q01–Q03) surgiram de preocupações com a sociedade contemporânea e a pergunta metodológica (Q04) foi acrescentada posteriormente. A extensão de uma explicação a outros períodos ou ambientes exige evidências específicas. Outras perguntas poderão ser incorporadas.
 
 <a name="q01"></a>
 
@@ -23,6 +23,14 @@ Quem agiu, a quem se dirigiu a ação e como a outra parte reagiu? Como terceiro
 ## Q03 · Avaliação de enunciados e prioridades morais
 
 Como a qualidade das evidências, a credibilidade de quem fala, o tom e a prioridade atribuída a diferentes valores morais influenciam o julgamento? Distinguimos a avaliação dos fatos da justificação moral.
+
+<a name="q04"></a>
+
+## Q04 · Menções e pessoas entrevistadas
+
+Quando só dispomos dos totais por ordem de menção de dois acontecimentos, o que podemos saber sobre o número de pessoas que citaram pelo menos um deles? Distinguimos o caso de uma pessoa citar vários acontecimentos do caso de uma resposta receber vários códigos.
+
+[Quantas pessoas citaram pelo menos um acontecimento?](MENTIONS.md#pt-br) · [Dados de cálculo](mentions.tsv) · [Código de reprodução](tools/check_mentions.py)
 
 ## Mensuração e interpretação
 

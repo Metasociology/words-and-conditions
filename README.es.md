@@ -16,16 +16,20 @@ El estudio abarca testimonios y tradiciones orales, textos jurídicos e instituc
 
 [Principios para analizar los juicios intuitivos](RESEARCH.md#principles-es) · [Distinción entre la perspectiva de quien investiga y la evidencia científica](RESEARCH.md#perspective-es)
 
-La primera pregunta es cómo distinguir los cambios en lo que se dice ante distintos públicos de los cambios en lo que después recuerda quien habló. Los materiales publicados presentan las preguntas y los procedimientos de evaluación. Todavía no hay resultados empíricos cotejados con las fuentes originales y revisados.
+La primera pregunta es cómo distinguir los cambios en lo que se dice ante distintos públicos de los cambios en lo que después recuerda quien habló.
 
 - [Q01 · Responsabilidad, castigo y comunidad](INDEX.es.md#q01)
 - [Q02 · Interacciones entre grupos](INDEX.es.md#q02)
 - [Q03 · Evaluación de los enunciados y prioridades morales](INDEX.es.md#q03)
+- [Q04 · Menciones y personas encuestadas](INDEX.es.md#q04)
+
+En una encuesta, las menciones de dos acontecimientos suman 643. El intervalo de personas que pudo mencionarlos depende del tratamiento de las coincidencias y del orden de mención. [**¿Cuántas personas mencionaron al menos un acontecimiento?**](MENTIONS.md#es) · [Alcance de la revisión](MENTIONS.md#review-es)
 
 ## Comprobaciones
 
 ```sh
 python -I -B tools/check_public.py
+python -I -B tools/check_mentions.py
 ```
 
 La comprobación local abarca los enlaces entre documentos en cinco idiomas, los identificadores de las preguntas y el formato del registro de evidencias. La exactitud de las traducciones y la validez de las hipótesis requieren una revisión aparte.

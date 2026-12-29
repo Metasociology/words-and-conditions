@@ -4,7 +4,7 @@
 
 [Words & Conditions](README.en.md) · [Research record](RESEARCH.md#en)
 
-These three starting points arise from concerns about contemporary society. Extending an explanation to another period or setting requires separate evidence. Further questions may be added.
+The three original questions (Q01–Q03) arose from concerns about contemporary society, and the methodological question (Q04) was added later. Extending an explanation to another period or setting requires separate evidence. Further questions may be added.
 
 <a name="q01"></a>
 
@@ -23,6 +23,14 @@ Who acted toward whom, and how did the other group respond? How do third parties
 ## Q03 · Assessing statements and moral priorities
 
 How do the quality of evidence, speaker credibility, tone and the priority given to different moral values enter judgments? We distinguish factual assessments from moral justifications.
+
+<a name="q04"></a>
+
+## Q04 · Mentions and respondents
+
+When only totals by mention order survive for two events, what can we tell about the number of people who mentioned at least one? We distinguish a person mentioning multiple events from a single response receiving multiple codes.
+
+[How many people mentioned at least one event?](MENTIONS.md#en) · [Input data](mentions.tsv) · [Reproduction code](tools/check_mentions.py)
 
 ## Measurement and interpretation
 

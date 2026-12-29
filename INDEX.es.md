@@ -4,7 +4,7 @@
 
 [Words & Conditions](README.es.md) · [Registro de investigación](RESEARCH.md#es)
 
-Estas tres preguntas surgen de inquietudes sobre la sociedad contemporánea. Extender una explicación a otras épocas o entornos requiere evidencia específica. Se podrán incorporar más preguntas.
+Las tres preguntas iniciales (Q01–Q03) surgieron de inquietudes sobre la sociedad contemporánea y la pregunta metodológica (Q04) se añadió después. Extender una explicación a otras épocas o entornos requiere evidencia específica. Se podrán incorporar más preguntas.
 
 <a name="q01"></a>
 
@@ -23,6 +23,14 @@ Estas tres preguntas surgen de inquietudes sobre la sociedad contemporánea. Ext
 ## Q03 · Evaluación de los enunciados y prioridades morales
 
 ¿Cómo intervienen en el juicio la calidad de la evidencia, la credibilidad de quien habla, el tono y la prioridad que se atribuye a distintos valores morales? Distinguimos la evaluación de los hechos de la justificación moral.
+
+<a name="q04"></a>
+
+## Q04 · Menciones y personas encuestadas
+
+Si solo disponemos de los totales por orden de mención de dos acontecimientos, ¿qué podemos saber del número de personas que mencionaron al menos uno? Distinguimos entre una persona que menciona varios acontecimientos y una respuesta que recibe varios códigos.
+
+[¿Cuántas personas mencionaron al menos un acontecimiento?](MENTIONS.md#es) · [Datos de cálculo](mentions.tsv) · [Código de reproducción](tools/check_mentions.py)
 
 ## Medición e interpretación
 

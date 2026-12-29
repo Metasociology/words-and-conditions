@@ -38,6 +38,12 @@ OpenAI Codex `gpt-6.3-astra` · 고문의 한국어 일반 원칙 제안(`ultra`
 
 이번 변경 부분의 독립 검토 담당(`ultra`) · 검증 및 게시 담당(`medium`)
 
+### 2026-12-29 · 언급 수와 응답자 수
+
+한 조사에서 나온 두 사건의 집계와 이 집계에서 유도한 조건부 인원 범위를 구분한다. 첫 번째 응답의 중복만 제한해도 성립하는 범위와 같은 사건이 반복 집계됐을 때의 한계를 명시했다. 연구 방법상의 이 질문은 열려 있다.
+
+[Q04](INDEX.md#q04) · [두 사건 중 하나라도 언급한 사람은 몇 명일까?](MENTIONS.md#ko) · [검토 범위](MENTIONS.md#review-ko) · [재현 코드](tools/check_mentions.py)
+
 <a name="en"></a>
 
 ## English · Research record
@@ -73,6 +79,12 @@ Starting with a particular case can lead us to tailor our criteria to that case.
 OpenAI Codex `gpt-6.3-astra` assisted with this addition. The adviser (`ultra`) drafted the general principles in Korean. The research session (`high`) handled editing and translation across the five editions.
 
 Independent review of this change (`ultra`) · Verification and publication (`medium`)
+
+### 2026-12-29 · Mentions and respondents
+
+We distinguish the counts for two events in one survey from the conditional range of respondents derived from them. We explain when restricting overlap in the first position suffices and why repeated counting within an event would invalidate the calculation. This methodological question remains open.
+
+[Q04](INDEX.en.md#q04) · [How many people mentioned at least one event?](MENTIONS.md#en) · [Scope of review](MENTIONS.md#review-en) · [Reproduction code](tools/check_mentions.py)
 
 <a name="ja"></a>
 
@@ -110,6 +122,12 @@ OpenAI Codex `gpt-6.3-astra` · 助言担当による一般原則の韓国語案
 
 変更箇所の独立レビュー担当（`ultra`）・検証と公開の担当（`medium`）
 
+### 2026-12-29 · 言及数と回答者数
+
+同じ調査の二つの出来事の集計と、そこから条件付きで求めた回答者数の範囲を区別した。最初の回答の重複だけを制限すれば足りる条件と、同一の出来事を重複集計した場合の限界を明記した。この方法上の問いは未決である。
+
+[Q04](INDEX.ja.md#q04) · [少なくとも一方を挙げた人は何人か](MENTIONS.md#ja) · [検討の範囲](MENTIONS.md#review-ja) · [再現コード](tools/check_mentions.py)
+
 <a name="es"></a>
 
 ## Español · Registro de investigación
@@ -146,6 +164,12 @@ Para esta ampliación se utilizó OpenAI Codex `gpt-6.3-astra`. La sesión de as
 
 Revisión independiente de los cambios (`ultra`) · Verificación y publicación (`medium`)
 
+### 2026-12-29 · Menciones y personas encuestadas
+
+Distinguimos los recuentos de dos acontecimientos de una misma encuesta del intervalo de personas que se deduce bajo ciertas condiciones. Explicamos cuándo basta con restringir las coincidencias en la primera posición y por qué la repetición de una persona dentro de un mismo acontecimiento invalidaría el cálculo. La pregunta metodológica sigue abierta.
+
+[Q04](INDEX.es.md#q04) · [¿Cuántas personas mencionaron al menos un acontecimiento?](MENTIONS.md#es) · [Alcance de la revisión](MENTIONS.md#review-es) · [Código de reproducción](tools/check_mentions.py)
+
 <a name="pt-br"></a>
 
 ## Português (Brasil) · Registro da pesquisa
@@ -181,3 +205,9 @@ Apresentar primeiro um caso específico pode nos levar a ajustar os critérios a
 Para este acréscimo, utilizamos o OpenAI Codex `gpt-6.3-astra`. A sessão de assessoria (`ultra`) preparou o texto dos princípios gerais em coreano. A sessão de pesquisa (`high`) cuidou da edição e da tradução das cinco versões.
 
 Revisão independente das alterações (`ultra`) · Verificação e publicação (`medium`)
+
+### 2026-12-29 · Menções e pessoas entrevistadas
+
+Distinguimos as contagens de dois acontecimentos na mesma pesquisa do intervalo de pessoas obtido sob certas condições. Explicamos quando basta restringir a sobreposição na primeira posição e por que contar a mesma pessoa mais de uma vez para o mesmo acontecimento invalidaria o cálculo. A pergunta metodológica permanece em aberto.
+
+[Q04](INDEX.pt-BR.md#q04) · [Quantas pessoas citaram pelo menos um acontecimento?](MENTIONS.md#pt-br) · [Escopo da revisão](MENTIONS.md#review-pt-br) · [Código de reprodução](tools/check_mentions.py)

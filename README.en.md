@@ -16,16 +16,20 @@ The scope spans oral testimony, law and institutions, literary and religious tex
 
 [Principles for analyzing intuitive judgments](RESEARCH.md#principles-en) · [Distinguishing the researcher’s perspective from research evidence](RESEARCH.md#perspective-en)
 
-Our first question asks how to distinguish changes in what speakers say to different audiences from changes in what they later recall. The public materials describe questions and review procedures. No empirical findings have yet completed source verification and review.
+Our first question asks how to distinguish changes in what speakers say to different audiences from changes in what they later recall.
 
 - [Q01 · Responsibility, punishment and community](INDEX.en.md#q01)
 - [Q02 · Interactions between groups](INDEX.en.md#q02)
 - [Q03 · Assessing statements and moral priorities](INDEX.en.md#q03)
+- [Q04 · Mentions and respondents](INDEX.en.md#q04)
+
+In one survey the two event counts add up to 643 mentions. The possible number of people depends on how overlaps and mention order are handled. [**How many people mentioned at least one event?**](MENTIONS.md#en) · [Scope of review](MENTIONS.md#review-en)
 
 ## Checks
 
 ```sh
 python -I -B tools/check_public.py
+python -I -B tools/check_mentions.py
 ```
 
 The local check covers links across five editions, question IDs and the structure of the evidence register. Translation accuracy and the validity of hypotheses require separate review.

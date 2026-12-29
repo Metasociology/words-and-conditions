@@ -16,16 +16,20 @@ O estudo abrange relatos e tradições orais, textos jurídicos e institucionais
 
 [Princípios para analisar julgamentos intuitivos](RESEARCH.md#principles-pt-br) · [Distinção entre a perspectiva de quem pesquisa e as evidências da pesquisa](RESEARCH.md#perspective-pt-br)
 
-A primeira pergunta é como distinguir as mudanças no que se diz a diferentes públicos das mudanças no que a pessoa que falou recorda mais tarde. Os materiais públicos apresentam as perguntas e os procedimentos de avaliação. Ainda não há resultados empíricos conferidos nas fontes originais e revisados.
+A primeira pergunta é como distinguir as mudanças no que se diz a diferentes públicos das mudanças no que a pessoa que falou recorda mais tarde.
 
 - [Q01 · Responsabilidade, punição e comunidade](INDEX.pt-BR.md#q01)
 - [Q02 · Interações entre grupos](INDEX.pt-BR.md#q02)
 - [Q03 · Avaliação de enunciados e prioridades morais](INDEX.pt-BR.md#q03)
+- [Q04 · Menções e pessoas entrevistadas](INDEX.pt-BR.md#q04)
+
+Em uma pesquisa, as menções a dois acontecimentos somam 643. O intervalo possível de pessoas depende de como se consideram as sobreposições e a ordem das menções. [**Quantas pessoas citaram pelo menos um acontecimento?**](MENTIONS.md#pt-br) · [Escopo da revisão](MENTIONS.md#review-pt-br)
 
 ## Verificações
 
 ```sh
 python -I -B tools/check_public.py
+python -I -B tools/check_mentions.py
 ```
 
 A verificação local abrange os links entre os documentos nos cinco idiomas, os identificadores das perguntas e o formato do registro de evidências. A precisão das traduções e a validade das hipóteses exigem avaliação separada.
