@@ -8,9 +8,9 @@
 
 **Según lo que digamos y ante quién lo digamos, ¿qué queda registrado y qué queda fuera?**
 
-Si conocemos las circunstancias en las que alguien habló o escribió, ¿hasta qué punto podemos explicar la acción humana y el cambio social a partir de las palabras que quedaron registradas?
+Empezamos por averiguar quién dijo qué, a quién, en qué circunstancias y cómo quedaron registradas esas palabras. Partimos de la hipótesis de que tanto la psicología de cada persona como su entorno social influyen en lo que dice y escribe.
 
-El estudio abarca testimonios y tradiciones orales, textos jurídicos e institucionales, obras literarias, escritos religiosos, relatos históricos, periodismo e intercambios en línea a lo largo de la historia de la humanidad. Partimos de la hipótesis de que los mecanismos psicológicos de quien se expresa y las condiciones de su entorno configuran conjuntamente lo que dice y escribe.
+Estudiamos lo que la humanidad ha dejado registrado a lo largo de su historia en relatos orales y testimonios, leyes y documentos institucionales, obras literarias, textos religiosos, obras históricas, textos periodísticos y conversaciones en línea. ¿Hasta qué punto permiten estos registros explicar el comportamiento humano y el cambio social?
 
 [Preguntas de investigación](INDEX.es.md) · [Registro de investigación](RESEARCH.md#es) · [Cómo contribuir](CONTRIBUTING.md#es) · [Cómo citar](CITATION.cff) · [Licencias](LICENSING.md#es)
 

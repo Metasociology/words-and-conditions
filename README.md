@@ -8,9 +8,9 @@
 
 **What gets recorded and what gets left out? How does that depend on what we say and who is listening?**
 
-How far can we explain human action and social change from the words people leave behind if we know the circumstances in which they spoke or wrote?
+We ask who said what to whom, under what circumstances, and how those words came to be recorded. Our starting hypothesis is that a person’s psychology and social setting jointly shape what they say and write.
 
-The scope spans oral testimony, law and institutions, literary and religious texts, historical accounts, journalism and online exchanges across human history. Our starting hypothesis is that the psychology of those expressing themselves and the circumstances of expression jointly shape what people say and write.
+We study records from across human history, including oral accounts and testimony, laws and institutional records, literature, religious texts, historical accounts, news reports and online conversations. How far can these records help us explain human behaviour and social change?
 
 [Research questions](INDEX.md) · [Research record](RESEARCH.md#en) · [Contributing](CONTRIBUTING.md#en) · [Citation](CITATION.cff) · [Licensing](LICENSING.md#en)
 

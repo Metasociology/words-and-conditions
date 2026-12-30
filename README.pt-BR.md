@@ -8,9 +8,9 @@
 
 **O que fica registrado e o que fica de fora, dependendo do que se diz e diante de quem se fala?**
 
-Quando conhecemos as circunstâncias em que alguém falou ou escreveu, até que ponto suas palavras nos ajudam a explicar o comportamento humano e as mudanças sociais?
+Começamos por investigar quem disse o quê, a quem, em que circunstâncias e como essas palavras ficaram registradas. Partimos da hipótese de que tanto a psicologia de cada pessoa quanto o ambiente social influenciam o que ela diz e escreve.
 
-O estudo abrange relatos e tradições orais, textos jurídicos e institucionais, obras literárias, escritos religiosos, narrativas históricas, jornalismo e interações on-line ao longo da história da humanidade. Partimos da hipótese de que os mecanismos psicológicos de quem se expressa e as condições do ambiente atuam em conjunto na formação do que se diz e se escreve.
+Estudamos o que a humanidade registrou ao longo da história em relatos orais e depoimentos, leis e documentos institucionais, obras literárias, textos religiosos, narrativas históricas, textos da imprensa e conversas on-line. Até que ponto esses registros permitem explicar o comportamento humano e as mudanças sociais?
 
 [Perguntas de pesquisa](INDEX.pt-BR.md) · [Registro da pesquisa](RESEARCH.md#pt-br) · [Como contribuir](CONTRIBUTING.md#pt-br) · [Como citar](CITATION.cff) · [Licenças](LICENSING.md#pt-br)
 
