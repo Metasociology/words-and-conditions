@@ -12,6 +12,15 @@
 
 [연구 질문](INDEX.md) · [연구 기록](RESEARCH.md#ko) · [기여 방법](CONTRIBUTING.md#ko) · [인용](CITATION.cff) · [이용 조건](LICENSING.md#ko)
 
+## Metasociology 연구 프로그램 · 4/4
+
+1. [wom-research](https://github.com/Metasociology/wom-research/blob/main/README.md) · 사회과학 논문의 측정 규칙을 여러 언어로 구현하고 같은 입력에서 결과가 달라지는 조건을 확인한다.
+2. [wom](https://github.com/Metasociology/wom/blob/main/README.md) · 판단을 다시 검토할 수 있도록 측정과 추론의 전제, 결론과 근거를 함께 기록하는 언어를 설계한다.
+3. [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.md) · 논문의 인용 관계와 의미 유사도를 비교하고, 인용 문맥에서 어떤 해석을 뒷받침할 수 있는지 연구한다.
+4. **Words & Conditions** · 사람이 말하고 쓰는 방식에 영향을 미치는 심리적·사회적 조건과 그 상호작용을 연구한다.
+
+[연구 간 연결과 편집·검토 범위](RESEARCH.md#ko)
+
 ## 연구 계획
 
 [직관적 판단을 분석하는 원칙](RESEARCH.md#principles-ko) · [연구자의 관점과 연구 근거의 구분](RESEARCH.md#perspective-ko)
@@ -35,10 +44,6 @@ python -I -B tools/check_mentions.py
 로컬 검사는 다섯 언어판의 문서 연결, 질문 ID와 근거표의 형식을 확인한다. 번역의 정확성이나 가설의 타당성은 따로 검토한다.
 
 [documents.tsv](documents.tsv) · [questions.tsv](questions.tsv) · [evidence.tsv](evidence.tsv)
-
-## 관련 프로젝트
-
-[wom-research](https://github.com/Metasociology/wom-research/blob/main/README.md) · [wom](https://github.com/Metasociology/wom/blob/main/README.md) · [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.md)
 
 ## 연구 기록
 

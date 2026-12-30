@@ -12,6 +12,15 @@ El estudio abarca testimonios y tradiciones orales, textos jurídicos e instituc
 
 [Preguntas de investigación](INDEX.es.md) · [Registro de investigación](RESEARCH.md#es) · [Cómo contribuir](CONTRIBUTING.md#es) · [Cómo citar](CITATION.cff) · [Licencias](LICENSING.md#es)
 
+## Programa de investigación Metasociology · 4/4
+
+1. [wom-research](https://github.com/Metasociology/wom-research/blob/main/README.es.md) · Reproducir en varios lenguajes las reglas de medición de artículos de ciencias sociales e identificar cuándo los mismos datos producen resultados distintos.
+2. [wom](https://github.com/Metasociology/wom/blob/main/README.es.md) · Diseñar un lenguaje que permita revisar el razonamiento al registrar los supuestos de la medición y la inferencia junto con las conclusiones y sus fundamentos.
+3. [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.es.md) · Comparar las relaciones de citación entre artículos con su similitud semántica y examinar qué interpretaciones respalda el contexto de una cita.
+4. **Words & Conditions** · Investigar cómo interactúan las condiciones psicológicas y sociales que influyen en la manera de hablar y escribir.
+
+[Relación entre los estudios y alcance de la revisión editorial](RESEARCH.md#es)
+
 ## Plan de investigación
 
 [Principios para analizar los juicios intuitivos](RESEARCH.md#principles-es) · [Distinción entre la perspectiva de quien investiga y la evidencia científica](RESEARCH.md#perspective-es)
@@ -35,10 +44,6 @@ python -I -B tools/check_mentions.py
 La comprobación local abarca los enlaces entre documentos en cinco idiomas, los identificadores de las preguntas y el formato del registro de evidencias. La exactitud de las traducciones y la validez de las hipótesis requieren una revisión aparte.
 
 [documents.tsv](documents.tsv) · [questions.tsv](questions.tsv) · [evidence.tsv](evidence.tsv)
-
-## Proyectos relacionados
-
-[wom-research](https://github.com/Metasociology/wom-research/blob/main/README.es.md) · [wom](https://github.com/Metasociology/wom/blob/main/README.es.md) · [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.es.md)
 
 ## Registro de investigación
 

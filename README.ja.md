@@ -12,6 +12,15 @@
 
 [研究上の問い](INDEX.ja.md) · [研究記録](RESEARCH.md#ja) · [貢献の手引き](CONTRIBUTING.md#ja) · [引用方法](CITATION.cff) · [利用条件](LICENSING.md#ja)
 
+## Metasociology 研究プログラム · 4/4
+
+1. [wom-research](https://github.com/Metasociology/wom-research/blob/main/README.ja.md) · 社会科学の論文にある測定規則を複数の言語で実装し、同じ入力から異なる結果が生じる条件を調べる。
+2. [wom](https://github.com/Metasociology/wom/blob/main/README.ja.md) · 判断を再検討できるように、測定と推論の前提を結論や根拠とともに記録する言語を設計する。
+3. [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.ja.md) · 論文間の引用関係と意味の類似性を比較し、引用の文脈からどのような解釈が裏づけられるかを調べる。
+4. **Words & Conditions** · 人の話し方や書き方を形づくる心理的・社会的条件と、その相互作用を研究する。
+
+[研究間の関係と編集・照合の範囲](RESEARCH.md#ja)
+
 ## 研究計画
 
 [直観的な判断を分析するための原則](RESEARCH.md#principles-ja) · [研究者の視点と研究上の根拠の区別](RESEARCH.md#perspective-ja)
@@ -35,10 +44,6 @@ python -I -B tools/check_mentions.py
 ローカル検査では五つの言語版の文書間リンク、問いのID、根拠一覧の形式を確認する。訳文の正確さや仮説の妥当性は別途検討を要する。
 
 [documents.tsv](documents.tsv) · [questions.tsv](questions.tsv) · [evidence.tsv](evidence.tsv)
-
-## 関連プロジェクト
-
-[wom-research](https://github.com/Metasociology/wom-research/blob/main/README.ja.md) · [wom](https://github.com/Metasociology/wom/blob/main/README.ja.md) · [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.ja.md)
 
 ## 研究記録
 

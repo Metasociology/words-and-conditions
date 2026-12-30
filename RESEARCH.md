@@ -6,6 +6,12 @@
 
 ## 한국어 · 연구 기록
 
+### [Metasociology 연구 프로그램](README.md) · 2026-12-30
+
+용어를 찾는 일과 개념을 정의하는 일을 구분한다. 문헌별 정의와 분석 단위, 관찰 가능한 지표를 대조한 뒤 어떤 조건에서 그 개념을 측정할 수 있는지 검토한다.
+
+연구자가 읽는 순서를 정했다. OpenAI Codex `gpt-6.3-astra` (`ultra`)의 별도 세션들이 연구 간 질문 정리, 다섯 언어 편집과 판본 관리, 최종 문안의 독립 대조를 나누어 맡았다. 대조 범위는 예제와 설명의 대응, 언어 간 의미와 링크다. 이 편집으로 새로운 실증 결과를 검증하지 않았다.
+
 [Words & Conditions](README.md) · [연구 질문](INDEX.md)
 
 <a name="perspective-ko"></a>
@@ -47,6 +53,12 @@ OpenAI Codex `gpt-6.3-astra` · 고문의 한국어 일반 원칙 제안(`ultra`
 <a name="en"></a>
 
 ## English · Research record
+
+### [Metasociology research programme](README.en.md) · 2026-12-30
+
+Finding a term and defining a concept are separate tasks. We compare definitions, units of analysis and observable indicators across sources to assess when a concept can be measured.
+
+The researcher set the reading order. Separate OpenAI Codex `gpt-6.3-astra` (`ultra`) sessions outlined the connections, edited and versioned the five language editions, and independently checked the final text against the examples, translations and links. This editorial review did not validate new empirical results.
 
 [Words & Conditions](README.en.md) · [Research questions](INDEX.en.md)
 
@@ -90,6 +102,12 @@ We distinguish the counts for two events in one survey from the conditional rang
 
 ## 日本語 · 研究記録
 
+### [Metasociology 研究プログラム](README.ja.md) · 2026-12-30
+
+用語の発見と概念の定義を区別する。文献ごとの定義、分析単位、観察可能な指標を比較し、どのような条件で測定できるかを検討する。
+
+研究者が読む順序を定めた。OpenAI Codex `gpt-6.3-astra`（`ultra`）の別々のセッションが、問いの関係の整理、5言語の編集と版管理、最終稿の独立した照合を分担した。照合の対象は事例と記述の対応、各言語の意味、リンクであり、新たな実証結果の検証は含まない。
+
 [Words & Conditions](README.ja.md) · [研究上の問い](INDEX.ja.md)
 
 <a name="perspective-ja"></a>
@@ -132,6 +150,12 @@ OpenAI Codex `gpt-6.3-astra` · 助言担当による一般原則の韓国語案
 
 ## Español · Registro de investigación
 
+### [Programa de investigación Metasociology](README.es.md) · 2026-12-30
+
+Identificar un término y definir un concepto son tareas distintas. Comparamos las definiciones, las unidades de análisis y los indicadores observables de distintas fuentes para evaluar en qué condiciones se puede medir el concepto.
+
+La persona responsable de la investigación fijó el orden de lectura. Distintas sesiones de OpenAI Codex `gpt-6.3-astra` (`ultra`) se repartieron la descripción de los vínculos, la edición en cinco idiomas y el control de versiones, y la revisión independiente del texto final. Se contrastaron los ejemplos, el sentido de las traducciones y los enlaces. Esta revisión editorial no validó resultados empíricos nuevos.
+
 [Words & Conditions](README.es.md) · [Preguntas de investigación](INDEX.es.md)
 
 <a name="perspective-es"></a>
@@ -173,6 +197,12 @@ Distinguimos los recuentos de dos acontecimientos de una misma encuesta del inte
 <a name="pt-br"></a>
 
 ## Português (Brasil) · Registro da pesquisa
+
+### [Programa de pesquisa Metasociology](README.pt-BR.md) · 2026-12-30
+
+Identificar um termo e definir um conceito são tarefas distintas. Comparamos definições, unidades de análise e indicadores observáveis em diferentes fontes para avaliar em que condições o conceito pode ser medido.
+
+A pessoa responsável pela pesquisa definiu a ordem de leitura. Sessões distintas do OpenAI Codex `gpt-6.3-astra` (`ultra`) dividiram a descrição dos vínculos, a edição nos cinco idiomas e o controle de versões, e a revisão independente do texto final. A revisão abrangeu a correspondência com os exemplos, o sentido das traduções e os links. Não houve validação de novos resultados empíricos nessa revisão editorial.
 
 [Words & Conditions](README.pt-BR.md) · [Perguntas de pesquisa](INDEX.pt-BR.md)
 
