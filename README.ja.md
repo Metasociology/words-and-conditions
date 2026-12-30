@@ -1,12 +1,14 @@
 # Words & Conditions
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 ## 人はどのような条件のもとで何を語るのか
 
 *言語表現に作用する心理的メカニズムと社会環境*
 
-誰が、誰に向けて、どこで、どのような条件のもとで語り、書くのか。その条件を知ることで、残された言葉から人びとの行為や社会の変化をどこまで説明できるだろうか。
+**誰の前で何を言うかによって、何が記録に残り、何が抜け落ちるのか？**
+
+言葉が生まれた状況を知ることで、残された言葉から人々の行動や社会の変化をどこまで説明できるだろうか。
 
 人類の歴史を通じて、口承や証言、法や制度に関する記録、文学作品、宗教文献、歴史叙述、報道、オンライン上のやり取りを対象とする。表現する人の心理的メカニズムと表現の場を取り巻く環境が、ともに発言や記述を形づくるという仮説から出発する。
 
@@ -14,10 +16,9 @@
 
 ## Metasociology 研究プログラム · 4/4
 
-1. [wom-research](https://github.com/Metasociology/wom-research/blob/main/README.ja.md) · 社会科学の論文にある測定規則を複数の言語で実装し、同じ入力から異なる結果が生じる条件を調べる。
-2. [wom](https://github.com/Metasociology/wom/blob/main/README.ja.md) · 判断を再検討できるように、測定と推論の前提を結論や根拠とともに記録する言語を設計する。
-3. [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.ja.md) · 論文間の引用関係と意味の類似性を比較し、引用の文脈からどのような解釈が裏づけられるかを調べる。
-4. **Words & Conditions** · 人の話し方や書き方を形づくる心理的・社会的条件と、その相互作用を研究する。
+[Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.ja.md) · [wom問題](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.ja.md)
+
+[wom-research](https://github.com/Metasociology/wom-research/blob/main/README.ja.md) · [wom](https://github.com/Metasociology/wom/blob/main/README.ja.md) · [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.ja.md) · **Words & Conditions**
 
 [研究間の関係と編集・照合の範囲](RESEARCH.md#ja)
 
@@ -25,7 +26,7 @@
 
 [直観的な判断を分析するための原則](RESEARCH.md#principles-ja) · [研究者の視点と研究上の根拠の区別](RESEARCH.md#perspective-ja)
 
-最初に、聞き手によって語り方が変わることと、話し手が後に思い出す内容が変わることをどう区別できるかを問う。
+たとえば、聞き手によって話す内容が変わる場合と、話し手が後になって違う内容を思い出す場合をどう区別できるだろうか。
 
 - [Q01 · 責任・処罰・共同体](INDEX.ja.md#q01)
 - [Q02 · 集団間の相互作用](INDEX.ja.md#q02)

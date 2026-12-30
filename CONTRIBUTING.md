@@ -1,30 +1,12 @@
 # Contributing
 
-[한국어](#ko) · [English](#en) · [日本語](#ja) · [Español](#es) · [Português (Brasil)](#pt-br)
-
-<a name="ko"></a>
-
-## 한국어 · 기여 방법
-
-[Words & Conditions](README.md) · [연구 질문](INDEX.md)
-
-문헌을 제안할 때는 서지와 영구 식별자, 해당 쪽·표·절, 원전에서 확인한 결과와 해석의 한계를 적는다. 반례나 정정은 관련 질문 ID와 판본을 밝힌다. 원문 파일과 개인 식별 정보는 제출하지 않는다. AI가 참여한 경우 제공사·도구·모델·추론 수준·역할과 검토 범위를 밝힌다.
-
-각 주장에 원전의 판본과 위치, 관측 단위, 비교 조건, 결과, 대립하는 설명과 한계를 연결한다. 문헌 간에 같은 원자료를 공유하는지도 확인한다. 자료로 판단하기 어려운 경우에는 이유를 명시하고 결론을 유보한다.
-
-로컬 검사는 다섯 언어판의 문서 연결, 질문 ID와 근거표의 형식을 확인한다. 번역의 정확성이나 가설의 타당성은 따로 검토한다.
-
-```sh
-python -I -B tools/check_public.py
-```
-
-[AGENTS.md](AGENTS.md) · [evidence.tsv](evidence.tsv) · [이용 조건](LICENSING.md#ko)
+[English](#en) · [한국어](#ko) · [日本語](#ja) · [Español](#es) · [Português (Brasil)](#pt-br)
 
 <a name="en"></a>
 
 ## English · Contributing
 
-[Words & Conditions](README.en.md) · [Research questions](INDEX.en.md)
+[Words & Conditions](README.md) · [Research questions](INDEX.md)
 
 To suggest a source, give a citation, persistent identifier, page, table or section, the reported result and its limits. Identify the question and revision for counterexamples or corrections. Omit source files and personal identifiers. Disclose AI providers, tools, model IDs, reasoning effort, roles and review scope.
 
@@ -37,6 +19,24 @@ python -I -B tools/check_public.py
 ```
 
 [AGENTS.md](AGENTS.md) · [evidence.tsv](evidence.tsv) · [Licensing](LICENSING.md#en)
+
+<a name="ko"></a>
+
+## 한국어 · 기여 방법
+
+[Words & Conditions](README.ko.md) · [연구 질문](INDEX.ko.md)
+
+문헌을 제안할 때는 서지와 영구 식별자, 해당 쪽·표·절, 원전에서 확인한 결과와 해석의 한계를 적는다. 반례나 정정은 관련 질문 ID와 판본을 밝힌다. 원문 파일과 개인 식별 정보는 제출하지 않는다. AI가 참여한 경우 제공사·도구·모델·추론 수준·역할과 검토 범위를 밝힌다.
+
+각 주장에 원전의 판본과 위치, 관측 단위, 비교 조건, 결과, 대립하는 설명과 한계를 연결한다. 문헌 간에 같은 원자료를 공유하는지도 확인한다. 자료로 판단하기 어려운 경우에는 이유를 명시하고 결론을 유보한다.
+
+로컬 검사는 다섯 언어판의 문서 연결, 질문 ID와 근거표의 형식을 확인한다. 번역의 정확성이나 가설의 타당성은 따로 검토한다.
+
+```sh
+python -I -B tools/check_public.py
+```
+
+[AGENTS.md](AGENTS.md) · [evidence.tsv](evidence.tsv) · [이용 조건](LICENSING.md#ko)
 
 <a name="ja"></a>
 

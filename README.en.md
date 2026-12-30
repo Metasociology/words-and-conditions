@@ -1,23 +1,24 @@
 # Words & Conditions
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 ## What Do Humans Say, and Under What Conditions?
 
 *Psychological Mechanisms and Social Environments Shaping Human Expression*
 
-Who speaks or writes to whom, where, and under what conditions? How far can evidence about those conditions help us explain human action and social change from the words people leave behind?
+**What gets recorded and what gets left out? How does that depend on what we say and who is listening?**
+
+How far can we explain human action and social change from the words people leave behind if we know the circumstances in which they spoke or wrote?
 
 The scope spans oral testimony, law and institutions, literary and religious texts, historical accounts, journalism and online exchanges across human history. Our starting hypothesis is that the psychology of those expressing themselves and the circumstances of expression jointly shape what people say and write.
 
-[Research questions](INDEX.en.md) · [Research record](RESEARCH.md#en) · [Contributing](CONTRIBUTING.md#en) · [Citation](CITATION.cff) · [Licensing](LICENSING.md#en)
+[Research questions](INDEX.md) · [Research record](RESEARCH.md#en) · [Contributing](CONTRIBUTING.md#en) · [Citation](CITATION.cff) · [Licensing](LICENSING.md#en)
 
 ## Metasociology research programme · 4/4
 
-1. [wom-research](https://github.com/Metasociology/wom-research/blob/main/README.en.md) · Implement measurement rules from social science papers in several languages and identify when the same inputs yield different results.
-2. [wom](https://github.com/Metasociology/wom/blob/main/README.en.md) · Design a language that records assumptions behind measurement and inference alongside conclusions and evidence so that the reasoning can be checked again.
-3. [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.en.md) · Compare citation links with semantic similarity between papers and examine which interpretations the context of a citation supports.
-4. **Words & Conditions** · Study how psychological and social conditions interact to shape the ways people speak and write.
+[Metasociology](https://github.com/Metasociology) · [The wom problem](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.md)
+
+[wom-research](https://github.com/Metasociology/wom-research/blob/main/README.md) · [wom](https://github.com/Metasociology/wom/blob/main/README.md) · [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.md) · **Words & Conditions**
 
 [Connections between studies and scope of editorial review](RESEARCH.md#en)
 
@@ -25,12 +26,12 @@ The scope spans oral testimony, law and institutions, literary and religious tex
 
 [Principles for analyzing intuitive judgments](RESEARCH.md#principles-en) · [Distinguishing the researcher’s perspective from research evidence](RESEARCH.md#perspective-en)
 
-Our first question asks how to distinguish changes in what speakers say to different audiences from changes in what they later recall.
+For example, how can we distinguish changes in what speakers say to different audiences from changes in what they later recall?
 
-- [Q01 · Responsibility, punishment and community](INDEX.en.md#q01)
-- [Q02 · Interactions between groups](INDEX.en.md#q02)
-- [Q03 · Assessing statements and moral priorities](INDEX.en.md#q03)
-- [Q04 · Mentions and respondents](INDEX.en.md#q04)
+- [Q01 · Responsibility, punishment and community](INDEX.md#q01)
+- [Q02 · Interactions between groups](INDEX.md#q02)
+- [Q03 · Assessing statements and moral priorities](INDEX.md#q03)
+- [Q04 · Mentions and respondents](INDEX.md#q04)
 
 In one survey the two event counts add up to 643 mentions. The possible number of people depends on how overlaps and mention order are handled. [**How many people mentioned at least one event?**](MENTIONS.md#en) · [Scope of review](MENTIONS.md#review-en)
 

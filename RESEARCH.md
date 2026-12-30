@@ -1,66 +1,26 @@
 # Research record
 
-[한국어](#ko) · [English](#en) · [日本語](#ja) · [Español](#es) · [Português (Brasil)](#pt-br)
-
-<a name="ko"></a>
-
-## 한국어 · 연구 기록
-
-### [Metasociology 연구 프로그램](README.md) · 2026-12-30
-
-용어를 찾는 일과 개념을 정의하는 일을 구분한다. 문헌별 정의와 분석 단위, 관찰 가능한 지표를 대조한 뒤 어떤 조건에서 그 개념을 측정할 수 있는지 검토한다.
-
-연구자가 읽는 순서를 정했다. OpenAI Codex `gpt-6.3-astra` (`ultra`)의 별도 세션들이 연구 간 질문 정리, 다섯 언어 편집과 판본 관리, 최종 문안의 독립 대조를 나누어 맡았다. 대조 범위는 예제와 설명의 대응, 언어 간 의미와 링크다. 이 편집으로 새로운 실증 결과를 검증하지 않았다.
-
-[Words & Conditions](README.md) · [연구 질문](INDEX.md)
-
-<a name="perspective-ko"></a>
-
-### 연구자의 관점과 연구 근거의 구분
-
-연구자의 경험과 직관은 질문의 출발점이 될 수 있다. 연구자와 연구를 돕는 AI 사이의 개인적인 대화와 그 대화에서 언급한 민감한 사례는 비공개로 보관하며, 연구 가설을 뒷받침하는 증거로 사용하지 않는다. Git에서는 `.gitignore`의 `private/` 규칙으로 비공개 작업 기록을 추적 대상에서 제외한다. 이 설정만으로 연구의 객관성이나 자료의 보안이 보장되지는 않는다.
-
-독자가 연구자의 선택이 결론에 미친 영향을 검토할 수 있도록 연구 질문과 가설, 개념의 정의와 조작화, 근거 문헌과 자료의 선정 기준, 분석 방법과 주요 결정의 이유, 반례와 수정 내역 및 한계, 공개할 수 있는 검증 코드와 검토 결과를 기록한다. AI의 연구 기여는 제공사·도구·모델·추론 수준·역할·검토 범위와 함께 공개한다.
-
-OpenAI Codex `gpt-6.3-astra` · 고문의 한국어 일반 원칙 제안(`ultra`) · 다섯 언어 편집과 자체검사(`high`) · 이번 문서 변경의 독립 검토(`ultra`) · 검증과 게시 총괄(`medium`)
-
-### 2026-12-28 · 연구 계획
-
-연구자는 심리학과 사회학의 지식을 바탕으로, 인간을 연구하는 AI가 어떤 근거와 전제로 판단했는지 다른 연구자도 검사할 수 있도록 하는 목표를 정했다. 향후 wom으로 표현 가능한 규칙과 경험적 대조 또는 해석이 필요한 부분을 구분할 예정이다.
-
-현대 사회에 관한 문제의식에서 나온 세 가지 출발점이다. 다른 시대와 환경에서 같은 설명이 성립하는지는 별도로 검토한다. 앞으로 질문을 추가할 수 있다.
-
-연구자가 이름과 연구 방향을 정했다. OpenAI Codex `gpt-6.3-astra` (`ultra`)가 최초 공개 문서와 다섯 언어판, 색인, 검사 코드를 작성하고 자체 점검했다. 같은 설정의 이름 제안 보조 세션이 영문 후보를 제시했다. 사람의 번역 감수는 아직 받지 않았다. 별도 OpenAI Codex `gpt-6.3-astra` (`ultra`) 세션이 초기 공개 후보의 문서와 검사 절차를 검토했다.
-
-<a name="principles-ko"></a>
-
-### 2026-12-28 · 직관적 판단을 분석하는 원칙
-
-기초 단계에서는 직관적인 판단을 이루는 가장 작은 요소와 그 연결 규칙을 찾는다. 관찰한 표현, 비교의 기준, 암묵적 전제, 사실에 대한 추론과 가치 판단을 따로 기술한다.
-
-특정 사례를 먼저 제시하면 그 사례에 맞춰 기준을 정할 수 있다. 따라서 판단에 필요한 조건과 판단을 유보하거나 바꿀 조건을 먼저 적고 이후 독립적으로 선정한 문헌과 반례로 검토한다.
-
-이번 보완에는 OpenAI Codex `gpt-6.3-astra`를 사용했다. 고문(`ultra`)이 일반 원칙의 한국어 문안을 정리했고, 연구 담당(`high`)이 다섯 언어판을 편집하고 번역했다.
-
-이번 변경 부분의 독립 검토 담당(`ultra`) · 검증 및 게시 담당(`medium`)
-
-### 2026-12-29 · 언급 수와 응답자 수
-
-한 조사에서 나온 두 사건의 집계와 이 집계에서 유도한 조건부 인원 범위를 구분한다. 첫 번째 응답의 중복만 제한해도 성립하는 범위와 같은 사건이 반복 집계됐을 때의 한계를 명시했다. 연구 방법상의 이 질문은 열려 있다.
-
-[Q04](INDEX.md#q04) · [두 사건 중 하나라도 언급한 사람은 몇 명일까?](MENTIONS.md#ko) · [검토 범위](MENTIONS.md#review-ko) · [재현 코드](tools/check_mentions.py)
+[English](#en) · [한국어](#ko) · [日本語](#ja) · [Español](#es) · [Português (Brasil)](#pt-br)
 
 <a name="en"></a>
 
 ## English · Research record
 
-### [Metasociology research programme](README.en.md) · 2026-12-30
+### Reading across the four projects · 2026-12-30
+
+Each project opens with a different part of the research question. English is the default. Korean editions use `.ko.md` and existing `.en.md` addresses retain the same English text.
+
+[Metasociology](https://github.com/Metasociology) · [The wom problem](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.md)
+
+OpenAI Codex `gpt-6.3-astra` (`ultra`) contributed to editing, translation, comparison of the five editions and navigation checks in separate sessions. Separate sessions reviewed the copy and links. This edition reports no new empirical results and has had no human translation review.
+
+### [Metasociology research programme](README.md) · 2026-12-30
 
 Finding a term and defining a concept are separate tasks. We compare definitions, units of analysis and observable indicators across sources to assess when a concept can be measured.
 
 The researcher set the reading order. Separate OpenAI Codex `gpt-6.3-astra` (`ultra`) sessions outlined the connections, edited and versioned the five language editions, and independently checked the final text against the examples, translations and links. This editorial review did not validate new empirical results.
 
-[Words & Conditions](README.en.md) · [Research questions](INDEX.en.md)
+[Words & Conditions](README.md) · [Research questions](INDEX.md)
 
 <a name="perspective-en"></a>
 
@@ -96,11 +56,75 @@ Independent review of this change (`ultra`) · Verification and publication (`me
 
 We distinguish the counts for two events in one survey from the conditional range of respondents derived from them. We explain when restricting overlap in the first position suffices and why repeated counting within an event would invalidate the calculation. This methodological question remains open.
 
-[Q04](INDEX.en.md#q04) · [How many people mentioned at least one event?](MENTIONS.md#en) · [Scope of review](MENTIONS.md#review-en) · [Reproduction code](tools/check_mentions.py)
+[Q04](INDEX.md#q04) · [How many people mentioned at least one event?](MENTIONS.md#en) · [Scope of review](MENTIONS.md#review-en) · [Reproduction code](tools/check_mentions.py)
+
+<a name="ko"></a>
+
+## 한국어 · 연구 기록
+
+### 네 연구를 이어 읽는 방법 · 2026-12-30
+
+연구자가 제시한 질문을 따라 네 연구를 연결했다. 각 연구의 첫 화면은 서로 다른 질문에서 출발한다. 영어를 기본으로 표시하며 한국어는 `.ko.md`에서 읽을 수 있다. 기존 영문 주소도 같은 내용을 가리킨다.
+
+[Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.ko.md) · [wom 문제](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.ko.md)
+
+OpenAI Codex `gpt-6.3-astra` (`ultra`) 세션들이 편집, 초벌 번역, 다섯 언어 대조와 문서 경로 검사에 각각 참여했다. 별도 세션에서 편집안과 링크를 검토했다. 새 실증 결과나 사람의 번역 감수를 포함하지 않는다.
+
+### [Metasociology 연구 프로그램](README.ko.md) · 2026-12-30
+
+용어를 찾는 일과 개념을 정의하는 일을 구분한다. 문헌별 정의와 분석 단위, 관찰 가능한 지표를 대조한 뒤 어떤 조건에서 그 개념을 측정할 수 있는지 검토한다.
+
+연구자가 읽는 순서를 정했다. OpenAI Codex `gpt-6.3-astra` (`ultra`)의 별도 세션들이 연구 간 질문 정리, 다섯 언어 편집과 판본 관리, 최종 문안의 독립 대조를 나누어 맡았다. 대조 범위는 예제와 설명의 대응, 언어 간 의미와 링크다. 이 편집으로 새로운 실증 결과를 검증하지 않았다.
+
+[Words & Conditions](README.ko.md) · [연구 질문](INDEX.ko.md)
+
+<a name="perspective-ko"></a>
+
+### 연구자의 관점과 연구 근거의 구분
+
+연구자의 경험과 직관은 질문의 출발점이 될 수 있다. 연구자와 연구를 돕는 AI 사이의 개인적인 대화와 그 대화에서 언급한 민감한 사례는 비공개로 보관하며, 연구 가설을 뒷받침하는 증거로 사용하지 않는다. Git에서는 `.gitignore`의 `private/` 규칙으로 비공개 작업 기록을 추적 대상에서 제외한다. 이 설정만으로 연구의 객관성이나 자료의 보안이 보장되지는 않는다.
+
+독자가 연구자의 선택이 결론에 미친 영향을 검토할 수 있도록 연구 질문과 가설, 개념의 정의와 조작화, 근거 문헌과 자료의 선정 기준, 분석 방법과 주요 결정의 이유, 반례와 수정 내역 및 한계, 공개할 수 있는 검증 코드와 검토 결과를 기록한다. AI의 연구 기여는 제공사·도구·모델·추론 수준·역할·검토 범위와 함께 공개한다.
+
+OpenAI Codex `gpt-6.3-astra` · 고문의 한국어 일반 원칙 제안(`ultra`) · 다섯 언어 편집과 자체검사(`high`) · 이번 문서 변경의 독립 검토(`ultra`) · 검증과 게시 총괄(`medium`)
+
+### 2026-12-28 · 연구 계획
+
+연구자는 심리학과 사회학의 지식을 바탕으로, 인간을 연구하는 AI가 어떤 근거와 전제로 판단했는지 다른 연구자도 검사할 수 있도록 하는 목표를 정했다. 향후 wom으로 표현 가능한 규칙과 경험적 대조 또는 해석이 필요한 부분을 구분할 예정이다.
+
+현대 사회에 관한 문제의식에서 나온 세 가지 출발점이다. 다른 시대와 환경에서 같은 설명이 성립하는지는 별도로 검토한다. 앞으로 질문을 추가할 수 있다.
+
+연구자가 이름과 연구 방향을 정했다. OpenAI Codex `gpt-6.3-astra` (`ultra`)가 최초 공개 문서와 다섯 언어판, 색인, 검사 코드를 작성하고 자체 점검했다. 같은 설정의 이름 제안 보조 세션이 영문 후보를 제시했다. 사람의 번역 감수는 아직 받지 않았다. 별도 OpenAI Codex `gpt-6.3-astra` (`ultra`) 세션이 초기 공개 후보의 문서와 검사 절차를 검토했다.
+
+<a name="principles-ko"></a>
+
+### 2026-12-28 · 직관적 판단을 분석하는 원칙
+
+기초 단계에서는 직관적인 판단을 이루는 가장 작은 요소와 그 연결 규칙을 찾는다. 관찰한 표현, 비교의 기준, 암묵적 전제, 사실에 대한 추론과 가치 판단을 따로 기술한다.
+
+특정 사례를 먼저 제시하면 그 사례에 맞춰 기준을 정할 수 있다. 따라서 판단에 필요한 조건과 판단을 유보하거나 바꿀 조건을 먼저 적고 이후 독립적으로 선정한 문헌과 반례로 검토한다.
+
+이번 보완에는 OpenAI Codex `gpt-6.3-astra`를 사용했다. 고문(`ultra`)이 일반 원칙의 한국어 문안을 정리했고, 연구 담당(`high`)이 다섯 언어판을 편집하고 번역했다.
+
+이번 변경 부분의 독립 검토 담당(`ultra`) · 검증 및 게시 담당(`medium`)
+
+### 2026-12-29 · 언급 수와 응답자 수
+
+한 조사에서 나온 두 사건의 집계와 이 집계에서 유도한 조건부 인원 범위를 구분한다. 첫 번째 응답의 중복만 제한해도 성립하는 범위와 같은 사건이 반복 집계됐을 때의 한계를 명시했다. 연구 방법상의 이 질문은 열려 있다.
+
+[Q04](INDEX.ko.md#q04) · [두 사건 중 하나라도 언급한 사람은 몇 명일까?](MENTIONS.md#ko) · [검토 범위](MENTIONS.md#review-ko) · [재현 코드](tools/check_mentions.py)
 
 <a name="ja"></a>
 
 ## 日本語 · 研究記録
+
+### 四つの研究をつなぐ問い · 2026-12-30
+
+四つの研究の入口に、それぞれの研究が受け持つ問いを置いた。英語を標準とし、韓国語版は `.ko.md` に移した。従来の `.en.md` でも同じ英語版を読める。
+
+[Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.ja.md) · [wom問題](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.ja.md)
+
+OpenAI Codex `gpt-6.3-astra` (`ultra`)が、編集、翻訳、五言語の照合、リンク検査を分担した。別のセッションで文面とリンクを確認した。新たな実証結果の報告や人による翻訳の監修は含まない。
 
 ### [Metasociology 研究プログラム](README.ja.md) · 2026-12-30
 
@@ -150,6 +174,14 @@ OpenAI Codex `gpt-6.3-astra` · 助言担当による一般原則の韓国語案
 
 ## Español · Registro de investigación
 
+### Cómo se relacionan los cuatro proyectos · 2026-12-30
+
+Cada proyecto parte de una pregunta distinta. El inglés es el idioma predeterminado. La versión coreana se encuentra en `.ko.md` y las direcciones anteriores con `.en.md` conservan el mismo texto en inglés.
+
+[Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.es.md) · [El problema wom](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.es.md)
+
+OpenAI Codex `gpt-6.3-astra` (`ultra`) participó en la edición, la traducción, el cotejo de las cinco versiones y las pruebas de navegación en sesiones separadas. Otras sesiones revisaron los textos y los enlaces. No se presentan nuevos resultados empíricos ni se ha realizado una revisión humana de las traducciones.
+
 ### [Programa de investigación Metasociology](README.es.md) · 2026-12-30
 
 Identificar un término y definir un concepto son tareas distintas. Comparamos las definiciones, las unidades de análisis y los indicadores observables de distintas fuentes para evaluar en qué condiciones se puede medir el concepto.
@@ -197,6 +229,14 @@ Distinguimos los recuentos de dos acontecimientos de una misma encuesta del inte
 <a name="pt-br"></a>
 
 ## Português (Brasil) · Registro da pesquisa
+
+### Como os quatro projetos se relacionam · 2026-12-30
+
+Cada projeto parte de uma pergunta diferente. O inglês é o idioma padrão. A versão em coreano está em `.ko.md` e os endereços anteriores com `.en.md` mantêm o mesmo texto em inglês.
+
+[Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.pt-BR.md) · [O problema wom](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.pt-BR.md)
+
+OpenAI Codex `gpt-6.3-astra` (`ultra`) participou da edição, da tradução, da comparação das cinco versões e dos testes de navegação em sessões distintas. Outras sessões revisaram os textos e os links. Esta edição não apresenta novos resultados empíricos. As traduções ainda não passaram por revisão humana.
 
 ### [Programa de pesquisa Metasociology](README.pt-BR.md) · 2026-12-30
 

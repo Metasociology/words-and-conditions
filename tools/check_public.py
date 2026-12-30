@@ -6,10 +6,16 @@ import re
 from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
-LANGS = {"ko": "", "en": ".en", "ja": ".ja", "es": ".es", "pt-br": ".pt-BR"}
+LANGS = {"en": "", "ko": ".ko", "ja": ".ja", "es": ".es", "pt-br": ".pt-BR"}
+# Preserve the published TSV schema independently of the reading order.
+TABLE_LANGS = ("ko", "en", "ja", "es", "pt-br")
 SIBLINGS = ("wom-research", "wom", "black-box-et-al")
 ORG = "https://github.com/Metasociology/"
-DOCUMENTS = ("README", "INDEX", "RESEARCH", "CONTRIBUTING", "LICENSING", "MENTIONS")
+EDITIONS = ("README", "INDEX")
+SHARED = ("RESEARCH", "CONTRIBUTING", "LICENSING", "MENTIONS")
+DOCUMENTS = EDITIONS + SHARED
+MIRRORS = {f"{doc}.en.md": f"{doc}.md" for doc in EDITIONS}
+LINK = re.compile(r"\]\(([^)]+)\)")
 EVIDENCE = ("evidence_id question_id citation edition locator unit comparison "
             "result alternative limits review_record").split()
 
@@ -32,6 +38,7 @@ def check_link(target, page=None):
     require(path.is_relative_to(ROOT) and path.is_file(), target)
     rel = path.relative_to(ROOT)
     require(not any(s in rel.parts for s in ("private", "raw", "scratch")), target)
+    require(rel.as_posix() not in MIRRORS, f"Use a canonical English link: {target}")
     if url.fragment:
         anchor = f'<a name="{url.fragment}"></a>'
         require(read(path).count(anchor) == 1, target)
@@ -50,30 +57,49 @@ def table(name, fields):
         return result
 
 
+def check_editions():
+    for alias, canonical in MIRRORS.items():
+        require((ROOT / alias).read_bytes() == (ROOT / canonical).read_bytes(),
+                f"{alias}: English copy differs from {canonical}")
+    for doc in SHARED:
+        body = read(f"{doc}.md")
+        require(LINK.findall(body.splitlines()[2]) == ["#" + lang for lang in LANGS],
+                f"{doc}: language menu")
+        # Split only at language boundaries, skipping anchors such as review-en.
+        parts = re.split(r'<a name="(' + "|".join(LANGS) + r')"></a>', body)
+        require(parts[1::2] == list(LANGS), f"{doc}: language sections")
+        for lang, section in zip(LANGS, parts[2::2], strict=True):
+            require(f"README{LANGS[lang]}.md" in LINK.findall(section),
+                    f"{doc}: {lang} return link")
+
+
 def main():
-    docs = table("documents.tsv", ["id", *LANGS])
-    questions = table("questions.tsv", ["question_id", "status", *LANGS])
+    docs = table("documents.tsv", ["id", *TABLE_LANGS])
+    questions = table("questions.tsv", ["question_id", "status", *TABLE_LANGS])
     evidence = table("evidence.tsv", EVIDENCE)
     require(set(docs) == {d.lower() for d in DOCUMENTS}, "Document IDs")
     require({"Q01", "Q02", "Q03"} <= questions.keys(), "Missing initial question")
     require(ORG + "words-and-conditions" in read("CITATION.cff"), "Citation URL")
+    check_editions()
     links = 0
     for page in ROOT.glob("*.md"):
         body = read(page)
-        for target in re.findall(r"\]\(([^)]+)\)", body):
+        for target in LINK.findall(body):
             check_link(target, page)
             links += 1
     for lang, suffix in LANGS.items():
         for doc in DOCUMENTS:
-            expected = (f"{doc}{suffix}.md" if doc in ("README", "INDEX")
+            expected = (f"{doc}{suffix}.md" if doc in EDITIONS
                         else f"{doc}.md#{lang}")
             require(docs[doc.lower()][lang] == expected, expected)
             check_link(expected)
         home = read(f"README{suffix}.md")
         index = read(f"INDEX{suffix}.md")
-        for end in LANGS.values():
-            require(f"](README{end}.md)" in home, f"README languages {lang}")
-            require(f"](INDEX{end}.md)" in index, f"INDEX languages {lang}")
+        for doc, text in (("README", home), ("INDEX", index)):
+            require(LINK.findall(text.splitlines()[2]) == [f"{doc}{end}.md" for end in LANGS.values()],
+                    f"{doc}: {lang} language menu")
+        require(f"INDEX{suffix}.md" in LINK.findall(home), f"README {lang}: index")
+        require(f"README{suffix}.md" in LINK.findall(index), f"INDEX {lang}: return link")
         for repo in SIBLINGS:
             require(f"]({ORG}{repo}/blob/main/README{suffix}.md)" in home, repo)
         require(set(re.findall(r"^## (Q\d+) · ", index, re.M)) == questions.keys(), lang)

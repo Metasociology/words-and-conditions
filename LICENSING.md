@@ -1,26 +1,26 @@
 # Licensing
 
-[한국어](#ko) · [English](#en) · [日本語](#ja) · [Español](#es) · [Português (Brasil)](#pt-br)
-
-<a name="ko"></a>
-
-## 한국어 · 이용 조건
-
-[Words & Conditions](README.md) · [연구 질문](INDEX.md)
-
-직접 작성한 검사 코드와 소프트웨어 메타데이터에는 Apache License 2.0을, 직접 쓴 글과 번역에는 CC BY 4.0을 적용한다. 글을 재사용할 때에는 기여자와 출처, 라이선스, 변경 사항을 표시한다. 외부 문헌과 자료의 권리는 원권리자에게 있다.
-
-[Apache License 2.0](LICENSE) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [인용](CITATION.cff)
+[English](#en) · [한국어](#ko) · [日本語](#ja) · [Español](#es) · [Português (Brasil)](#pt-br)
 
 <a name="en"></a>
 
 ## English · Licensing
 
-[Words & Conditions](README.en.md) · [Research questions](INDEX.en.md)
+[Words & Conditions](README.md) · [Research questions](INDEX.md)
 
 Original check code and software metadata use Apache License 2.0. Original prose and translations use CC BY 4.0. When reusing text, credit the contributors, link the source and license and indicate changes. External materials remain subject to their own terms.
 
 [Apache License 2.0](LICENSE) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [Citation](CITATION.cff)
+
+<a name="ko"></a>
+
+## 한국어 · 이용 조건
+
+[Words & Conditions](README.ko.md) · [연구 질문](INDEX.ko.md)
+
+직접 작성한 검사 코드와 소프트웨어 메타데이터에는 Apache License 2.0을, 직접 쓴 글과 번역에는 CC BY 4.0을 적용한다. 글을 재사용할 때에는 기여자와 출처, 라이선스, 변경 사항을 표시한다. 외부 문헌과 자료의 권리는 원권리자에게 있다.
+
+[Apache License 2.0](LICENSE) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [인용](CITATION.cff)
 
 <a name="ja"></a>
 

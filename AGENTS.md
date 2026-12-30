@@ -1,6 +1,6 @@
 # Working with Words & Conditions
 
-Read [the research record](RESEARCH.md#en), [the question index](INDEX.en.md) and [the contribution guide](CONTRIBUTING.md#en) before proposing edits. Match the requested language via [documents.tsv](documents.tsv). Preserve unrelated work and check for an existing pull request first.
+Read [the research record](RESEARCH.md#en), [the question index](INDEX.md) and [the contribution guide](CONTRIBUTING.md#en) before proposing edits. Match the requested language via [documents.tsv](documents.tsv). Preserve unrelated work and check for an existing pull request first.
 
 ## Research and evidence
 

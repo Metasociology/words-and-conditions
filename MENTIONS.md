@@ -1,72 +1,12 @@
 # Mentions and respondents
 
-[한국어](#ko) · [English](#en) · [日本語](#ja) · [Español](#es) · [Português (Brasil)](#pt-br)
-
-<a name="ko"></a>
-
-## 한국어 · 두 사건 중 하나라도 언급한 사람은 몇 명일까?
-
-[Words & Conditions](README.md) · [Q04](INDEX.md#q04) · [근거표](evidence.tsv) · [연구 기록](RESEARCH.md#ko) · [이용 조건](LICENSING.md#ko)
-
-두 사건의 언급 수는 합쳐서 **643건**이다. 사건별로 한 사람을 한 번씩만 셌다고 가정하면, 적어도 하나를 언급한 사람은 **367–643명**이다. 첫 번째 응답에서 같은 사람을 두 사건에 동시에 넣지 않았다면 범위는 **412–643명**으로 좁아진다. 원표만으로 실제 인원은 확정할 수 없다.
-
-**문헌**
-
-Howard Schuman & Jacqueline Scott (1989). Generations and Collective Memories. American Sociological Review 54, 359–381. 362–363쪽, 표 1, 주 2–5.
-
-[계산 자료](mentions.tsv) · [재현 코드](tools/check_mentions.py) · [검토 범위](#review-ko)
-
-### 조사에서 센 것
-
-Schuman과 Scott은 1985년 미국 성인을 대상으로 전화 확률표본조사를 실시했다. 지난 50년 동안 특히 중요하다고 생각하는 국내외 사건이나 변화 한두 가지를 꼽게 하고, 이유를 따로 물었다. 이 논문은 첫 번째와 두 번째 언급을 나눠 실었기 때문에 집계에서 사람 수를 어디까지 알 수 있는지 검토하기에 적합하다. 아래 두 행은 같은 조사에서 나왔다.
-
-참여자 1410명 중 이 질문에서 아무 사건도 말하지 않은 157명을 제외한 1253명이 비율의 분모다. 무언급을 조사 거절이나 기억 실패로 판정할 근거는 없다.
-
-| 사건 | 첫 번째 | 두 번째 | 합계 | 1253명 기준 |
-|---|---:|---:|---:|---:|
-| 제2차 세계대전 | 267 | 100 | 367 | 29.3% |
-| 베트남 전쟁 | 145 | 131 | 276 | 22.0% |
-
-### 인원수를 계산하는 조건
-
-두 사건을 모두 언급한 사람 수를 t라고 하자. 한 사람을 사건마다 한 번만 센다면 적어도 하나를 언급한 사람은 367 + 276 − t명이다. t는 0명부터 276명까지 가능하다. 같은 사람을 같은 사건 안에서도 중복 집계했다면 이 계산을 적용할 수 없다.
-
-**수정한 전제.** 처음에는 첫 번째와 두 번째 응답 각각에 사건 코드 하나만 붙는다고 가정했다. 이 표에서는 첫 번째 자리에서 두 사건에 모두 들어간 사람이 없다는 조건만 더해도 충분하다. 첫 번째에 이미 267 + 145 = 412명이 구별된다. 두 번째에 두 사건 코드를 함께 허용해도 이 하한은 유지된다. 다른 사건의 코드까지 제한할 필요도 없다.
-
-첫 번째 자리에서 정확히 한 사람이 두 사건에 모두 들어가고 두 번째 자리에서는 그런 사람이 없다면 411명도 가능하다. 반대로 첫 번째에는 없고 두 번째에 정확히 한 명이 두 사건에 함께 들어갔다면 413–642명이다. 이들은 가정별 계산이다. 실제 코딩 규칙이나 중복 인원을 관측한 결과가 아니다.
-
-### 재현과 해석
-
-첫 번째와 두 번째 자리에서 두 사건에 함께 집계된 인원을 각각 k와 w로 둔다. 자리를 바꿔 두 사건을 하나씩 언급한 사람은 두 방향으로 나뉜다. 각 방향의 최댓값은 두 칸에서 이미 함께 집계된 인원을 뺀 뒤 남은 수 중 작은 쪽이다.
-
-순서대로 x는 제2차 세계대전을 먼저 언급한 뒤 베트남 전쟁을 언급한 사람 수이고, y는 그 반대 순서의 인원이다.
-
-```text
-0 ≤ k ≤ 145    0 ≤ w ≤ 100
-0 ≤ x ≤ min(267 − k, 131 − w)
-0 ≤ y ≤ min(100 − w, 145 − k)
-t = k + w + x + y
-```
-
-각 방향에서 0부터 해당 상한까지 가능하다. 나머지는 한 사건만 언급한 사람으로 채울 수 있고 두 사건 합계가 조사 분모보다 작아 인원도 충분하다. 저장소 루트에서 아래 명령을 실행하면 분모와 두 비율, 가능한 정수 범위와 경계 사례를 확인할 수 있다.
-
-```sh
-python -I -B tools/check_mentions.py
-```
-
-<a name="review-ko"></a>
-
-### 검토와 한계
-
-언급 순서가 중요도 순위인지는 알 수 없다. 직접 겪은 일과 전해 들은 일 모두 응답할 수 있었다. 정확한 기억을 검사한 결과로 해석하거나, 두 행만으로 세대 차이의 원인을 판단할 수 없다. 실제 인원을 정하려면 사건별 중복 처리 규칙과 두 사건을 함께 언급한 사람 수가 필요하다.
-
-OpenAI Codex `gpt-6.3-astra`의 연구 담당이 원문 대조와 수치 정리(`high`), 조건별 계산·수정·다섯 언어 편집과 자체검사(`ultra`)를 맡았다. Anthropic Claude Code `claude-opus-5-6`(`high`)가 첫 번째 자리의 조건을 지적했다. 별도 OpenAI Codex `gpt-6.3-astra`(`ultra`) 검토자가 앞선 집계와 수정된 조건을 대조했다. 이 검토는 개인별 자료의 재분석이나 다섯 언어의 사람 감수를 포함하지 않는다. 연구 질문은 열려 있으며 명제 채택은 연구자가 결정한다.
+[English](#en) · [한국어](#ko) · [日本語](#ja) · [Español](#es) · [Português (Brasil)](#pt-br)
 
 <a name="en"></a>
 
 ## English · How many people mentioned at least one event?
 
-[Words & Conditions](README.en.md) · [Q04](INDEX.en.md#q04) · [Evidence](evidence.tsv) · [Research record](RESEARCH.md#en) · [Licensing](LICENSING.md#en)
+[Words & Conditions](README.md) · [Q04](INDEX.md#q04) · [Evidence](evidence.tsv) · [Research record](RESEARCH.md#en) · [Licensing](LICENSING.md#en)
 
 The two counts add up to **643 mentions**. If each person counts at most once per event, **367–643 people** mentioned at least one. If nobody was counted under both events in the first position, the range narrows to **412–643 people**. The table does not identify the exact number.
 
@@ -121,6 +61,66 @@ python -I -B tools/check_mentions.py
 Mention order need not rank importance. People could name events they experienced or learned about from others. These responses do not measure recall accuracy, and the two rows cannot establish the cause of generational differences. The exact count requires the rule for repeated mentions within each event and the number of people who mentioned both.
 
 The research session used OpenAI Codex `gpt-6.3-astra` for source checks and extraction (`high`), then for conditional calculations, revision, editing in five languages and self-checks (`ultra`). Anthropic Claude Code `claude-opus-5-6` (`high`) flagged the first-position assumption. A separate OpenAI Codex `gpt-6.3-astra` reviewer (`ultra`) checked the earlier tabulation and the revised conditions. That review did not include reanalysis of individual responses or human review of the translations. The question remains open. The researcher decides which propositions to adopt.
+
+<a name="ko"></a>
+
+## 한국어 · 두 사건 중 하나라도 언급한 사람은 몇 명일까?
+
+[Words & Conditions](README.ko.md) · [Q04](INDEX.ko.md#q04) · [근거표](evidence.tsv) · [연구 기록](RESEARCH.md#ko) · [이용 조건](LICENSING.md#ko)
+
+두 사건의 언급 수는 합쳐서 **643건**이다. 사건별로 한 사람을 한 번씩만 셌다고 가정하면, 적어도 하나를 언급한 사람은 **367–643명**이다. 첫 번째 응답에서 같은 사람을 두 사건에 동시에 넣지 않았다면 범위는 **412–643명**으로 좁아진다. 원표만으로 실제 인원은 확정할 수 없다.
+
+**문헌**
+
+Howard Schuman & Jacqueline Scott (1989). Generations and Collective Memories. American Sociological Review 54, 359–381. 362–363쪽, 표 1, 주 2–5.
+
+[계산 자료](mentions.tsv) · [재현 코드](tools/check_mentions.py) · [검토 범위](#review-ko)
+
+### 조사에서 센 것
+
+Schuman과 Scott은 1985년 미국 성인을 대상으로 전화 확률표본조사를 실시했다. 지난 50년 동안 특히 중요하다고 생각하는 국내외 사건이나 변화 한두 가지를 꼽게 하고, 이유를 따로 물었다. 이 논문은 첫 번째와 두 번째 언급을 나눠 실었기 때문에 집계에서 사람 수를 어디까지 알 수 있는지 검토하기에 적합하다. 아래 두 행은 같은 조사에서 나왔다.
+
+참여자 1410명 중 이 질문에서 아무 사건도 말하지 않은 157명을 제외한 1253명이 비율의 분모다. 무언급을 조사 거절이나 기억 실패로 판정할 근거는 없다.
+
+| 사건 | 첫 번째 | 두 번째 | 합계 | 1253명 기준 |
+|---|---:|---:|---:|---:|
+| 제2차 세계대전 | 267 | 100 | 367 | 29.3% |
+| 베트남 전쟁 | 145 | 131 | 276 | 22.0% |
+
+### 인원수를 계산하는 조건
+
+두 사건을 모두 언급한 사람 수를 t라고 하자. 한 사람을 사건마다 한 번만 센다면 적어도 하나를 언급한 사람은 367 + 276 − t명이다. t는 0명부터 276명까지 가능하다. 같은 사람을 같은 사건 안에서도 중복 집계했다면 이 계산을 적용할 수 없다.
+
+**수정한 전제.** 처음에는 첫 번째와 두 번째 응답 각각에 사건 코드 하나만 붙는다고 가정했다. 이 표에서는 첫 번째 자리에서 두 사건에 모두 들어간 사람이 없다는 조건만 더해도 충분하다. 첫 번째에 이미 267 + 145 = 412명이 구별된다. 두 번째에 두 사건 코드를 함께 허용해도 이 하한은 유지된다. 다른 사건의 코드까지 제한할 필요도 없다.
+
+첫 번째 자리에서 정확히 한 사람이 두 사건에 모두 들어가고 두 번째 자리에서는 그런 사람이 없다면 411명도 가능하다. 반대로 첫 번째에는 없고 두 번째에 정확히 한 명이 두 사건에 함께 들어갔다면 413–642명이다. 이들은 가정별 계산이다. 실제 코딩 규칙이나 중복 인원을 관측한 결과가 아니다.
+
+### 재현과 해석
+
+첫 번째와 두 번째 자리에서 두 사건에 함께 집계된 인원을 각각 k와 w로 둔다. 자리를 바꿔 두 사건을 하나씩 언급한 사람은 두 방향으로 나뉜다. 각 방향의 최댓값은 두 칸에서 이미 함께 집계된 인원을 뺀 뒤 남은 수 중 작은 쪽이다.
+
+순서대로 x는 제2차 세계대전을 먼저 언급한 뒤 베트남 전쟁을 언급한 사람 수이고, y는 그 반대 순서의 인원이다.
+
+```text
+0 ≤ k ≤ 145    0 ≤ w ≤ 100
+0 ≤ x ≤ min(267 − k, 131 − w)
+0 ≤ y ≤ min(100 − w, 145 − k)
+t = k + w + x + y
+```
+
+각 방향에서 0부터 해당 상한까지 가능하다. 나머지는 한 사건만 언급한 사람으로 채울 수 있고 두 사건 합계가 조사 분모보다 작아 인원도 충분하다. 저장소 루트에서 아래 명령을 실행하면 분모와 두 비율, 가능한 정수 범위와 경계 사례를 확인할 수 있다.
+
+```sh
+python -I -B tools/check_mentions.py
+```
+
+<a name="review-ko"></a>
+
+### 검토와 한계
+
+언급 순서가 중요도 순위인지는 알 수 없다. 직접 겪은 일과 전해 들은 일 모두 응답할 수 있었다. 정확한 기억을 검사한 결과로 해석하거나, 두 행만으로 세대 차이의 원인을 판단할 수 없다. 실제 인원을 정하려면 사건별 중복 처리 규칙과 두 사건을 함께 언급한 사람 수가 필요하다.
+
+OpenAI Codex `gpt-6.3-astra`의 연구 담당이 원문 대조와 수치 정리(`high`), 조건별 계산·수정·다섯 언어 편집과 자체검사(`ultra`)를 맡았다. Anthropic Claude Code `claude-opus-5-6`(`high`)가 첫 번째 자리의 조건을 지적했다. 별도 OpenAI Codex `gpt-6.3-astra`(`ultra`) 검토자가 앞선 집계와 수정된 조건을 대조했다. 이 검토는 개인별 자료의 재분석이나 다섯 언어의 사람 감수를 포함하지 않는다. 연구 질문은 열려 있으며 명제 채택은 연구자가 결정한다.
 
 <a name="ja"></a>
 

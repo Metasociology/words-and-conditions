@@ -1,12 +1,14 @@
 # Words & Conditions
 
-[한국어](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+[English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 ## O que dizem os seres humanos e em que condições?
 
 *Mecanismos psicológicos e ambientes sociais que moldam a expressão linguística*
 
-Quem fala ou escreve, a quem se dirige, onde e em que condições? Conhecendo essas condições, até que ponto podemos explicar a ação humana e a mudança social a partir das palavras que ficaram registradas?
+**O que fica registrado e o que fica de fora, dependendo do que se diz e diante de quem se fala?**
+
+Quando conhecemos as circunstâncias em que alguém falou ou escreveu, até que ponto suas palavras nos ajudam a explicar o comportamento humano e as mudanças sociais?
 
 O estudo abrange relatos e tradições orais, textos jurídicos e institucionais, obras literárias, escritos religiosos, narrativas históricas, jornalismo e interações on-line ao longo da história da humanidade. Partimos da hipótese de que os mecanismos psicológicos de quem se expressa e as condições do ambiente atuam em conjunto na formação do que se diz e se escreve.
 
@@ -14,10 +16,9 @@ O estudo abrange relatos e tradições orais, textos jurídicos e institucionais
 
 ## Programa de pesquisa Metasociology · 4/4
 
-1. [wom-research](https://github.com/Metasociology/wom-research/blob/main/README.pt-BR.md) · Implementar em várias linguagens as regras de mensuração de artigos de ciências sociais e identificar quando os mesmos dados geram resultados diferentes.
-2. [wom](https://github.com/Metasociology/wom/blob/main/README.pt-BR.md) · Projetar uma linguagem que registre os pressupostos da mensuração e da inferência junto com as conclusões e seus fundamentos para permitir a revisão do raciocínio.
-3. [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.pt-BR.md) · Comparar as relações de citação entre artigos com sua semelhança semântica e examinar quais interpretações o contexto de uma citação sustenta.
-4. **Words & Conditions** · Investigar como interagem as condições psicológicas e sociais que influenciam a maneira de falar e escrever.
+[Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.pt-BR.md) · [O problema wom](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.pt-BR.md)
+
+[wom-research](https://github.com/Metasociology/wom-research/blob/main/README.pt-BR.md) · [wom](https://github.com/Metasociology/wom/blob/main/README.pt-BR.md) · [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.pt-BR.md) · **Words & Conditions**
 
 [Relações entre os estudos e alcance da revisão editorial](RESEARCH.md#pt-br)
 
@@ -25,7 +26,7 @@ O estudo abrange relatos e tradições orais, textos jurídicos e institucionais
 
 [Princípios para analisar julgamentos intuitivos](RESEARCH.md#principles-pt-br) · [Distinção entre a perspectiva de quem pesquisa e as evidências da pesquisa](RESEARCH.md#perspective-pt-br)
 
-A primeira pergunta é como distinguir as mudanças no que se diz a diferentes públicos das mudanças no que a pessoa que falou recorda mais tarde.
+Por exemplo, como distinguir as mudanças no que se diz a diferentes públicos das mudanças no que a pessoa que falou recorda mais tarde?
 
 - [Q01 · Responsabilidade, punição e comunidade](INDEX.pt-BR.md#q01)
 - [Q02 · Interações entre grupos](INDEX.pt-BR.md#q02)

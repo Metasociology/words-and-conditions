@@ -1,6 +1,6 @@
 # Perguntas de pesquisa
 
-[한국어](INDEX.md) · [English](INDEX.en.md) · [日本語](INDEX.ja.md) · [Español](INDEX.es.md) · [Português (Brasil)](INDEX.pt-BR.md)
+[English](INDEX.md) · [한국어](INDEX.ko.md) · [日本語](INDEX.ja.md) · [Español](INDEX.es.md) · [Português (Brasil)](INDEX.pt-BR.md)
 
 [Words & Conditions](README.pt-BR.md) · [Registro da pesquisa](RESEARCH.md#pt-br)
 
