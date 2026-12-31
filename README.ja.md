@@ -14,9 +14,11 @@
 
 [研究上の問い](INDEX.ja.md) · [研究記録](RESEARCH.md#ja) · [貢献の手引き](CONTRIBUTING.md#ja) · [引用方法](CITATION.cff) · [利用条件](LICENSING.md#ja)
 
-## Metasociology 研究プログラム · 4/4
+<a id="metasociology-研究プログラム--44"></a>
 
-[Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.ja.md) · [wom問題](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.ja.md)
+## Metasociologyの第四の柱
+
+[Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.ja.md) · [wom問題](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.ja.md) · [wom-researchの四つの研究テーマ](https://github.com/Metasociology/wom-research/blob/main/INDEX.ja.md)
 
 [wom-research](https://github.com/Metasociology/wom-research/blob/main/README.ja.md) · [wom](https://github.com/Metasociology/wom/blob/main/README.ja.md) · [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.ja.md) · **Words & Conditions**
 

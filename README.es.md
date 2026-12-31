@@ -14,9 +14,11 @@ Estudiamos lo que la humanidad ha dejado registrado a lo largo de su historia en
 
 [Preguntas de investigación](INDEX.es.md) · [Registro de investigación](RESEARCH.md#es) · [Cómo contribuir](CONTRIBUTING.md#es) · [Cómo citar](CITATION.cff) · [Licencias](LICENSING.md#es)
 
-## Programa de investigación Metasociology · 4/4
+<a id="programa-de-investigación-metasociology--44"></a>
 
-[Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.es.md) · [El problema wom](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.es.md)
+## Cuarta línea de investigación de Metasociology
+
+[Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.es.md) · [El problema wom](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.es.md) · [Los cuatro temas de wom-research](https://github.com/Metasociology/wom-research/blob/main/INDEX.es.md)
 
 [wom-research](https://github.com/Metasociology/wom-research/blob/main/README.es.md) · [wom](https://github.com/Metasociology/wom/blob/main/README.es.md) · [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.es.md) · **Words & Conditions**
 

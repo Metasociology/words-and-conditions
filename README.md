@@ -14,9 +14,11 @@ We study records from across human history, including oral accounts and testimon
 
 [Research questions](INDEX.md) · [Research record](RESEARCH.md#en) · [Contributing](CONTRIBUTING.md#en) · [Citation](CITATION.cff) · [Licensing](LICENSING.md#en)
 
-## Metasociology research programme · 4/4
+<a id="metasociology-research-programme--44"></a>
 
-[Metasociology](https://github.com/Metasociology) · [The wom problem](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.md)
+## Metasociology · Fourth line of research
+
+[Metasociology](https://github.com/Metasociology) · [The wom problem](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.md) · [Four topics in wom-research](https://github.com/Metasociology/wom-research/blob/main/INDEX.md)
 
 [wom-research](https://github.com/Metasociology/wom-research/blob/main/README.md) · [wom](https://github.com/Metasociology/wom/blob/main/README.md) · [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.md) · **Words & Conditions**
 

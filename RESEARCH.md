@@ -6,6 +6,12 @@
 
 ## English · Research record
 
+### [Lines of research and topics](README.md) · 2026-12-31
+
+The research lead distinguishes four lines of research within Metasociology. Each line can cover several topics.
+
+OpenAI Codex `gpt-6.3-astra` (`ultra`) edited the five editions and checked the links. A separate Codex session with the same model and settings reviewed the wording and links. The translations have not undergone human review.
+
 ### Revised introduction · 2026-12-30
 
 The introduction distinguishes the circumstances in which people speak or write from the process by which their words enter the record.
@@ -67,6 +73,12 @@ We distinguish the counts for two events in one survey from the conditional rang
 <a name="ko"></a>
 
 ## 한국어 · 연구 기록
+
+### [네 갈래와 그 안의 꼭지](README.ko.md) · 2026-12-31
+
+연구자가 정한 위계에 따라 Metasociology의 네 연구를 ‘갈래’로, 한 갈래 안에서 다루는 연구 주제를 ‘꼭지’로 구분한다.
+
+OpenAI Codex `gpt-6.3-astra` (`ultra`)가 다섯 언어판의 문구와 연결을 정리하고 확인했다. 같은 모델과 설정을 사용한 별도 Codex 세션이 표현과 링크를 대조했다. 사람의 번역 감수는 받지 않았다.
 
 ### 첫 문단 개정 · 2026-12-30
 
@@ -130,6 +142,12 @@ OpenAI Codex `gpt-6.3-astra` · 고문의 한국어 일반 원칙 제안(`ultra`
 
 ## 日本語 · 研究記録
 
+### [研究の柱と個別のテーマ](README.ja.md) · 2026-12-31
+
+研究責任者の方針に沿って、Metasociologyの研究を四つの柱に分け、各柱の中に研究テーマを位置づけた。
+
+OpenAI Codex `gpt-6.3-astra`（`ultra`）が5言語の文面を整え、リンクを確認した。同じモデルと設定を使った別のCodexセッションで表現とリンクを点検した。翻訳はまだ人による校閲を受けていない。
+
 ### 導入文の改訂 · 2026-12-30
 
 人が語ったり書いたりしたときの状況と、その言葉が記録に残るまでの経緯を分けて説明した。
@@ -192,6 +210,12 @@ OpenAI Codex `gpt-6.3-astra` · 助言担当による一般原則の韓国語案
 
 ## Español · Registro de investigación
 
+### [Líneas de investigación y temas](README.es.md) · 2026-12-31
+
+La persona responsable de la investigación ha organizado el trabajo de Metasociology en cuatro líneas, cada una de las cuales puede abarcar varios temas.
+
+OpenAI Codex `gpt-6.3-astra` (`ultra`) editó las cinco versiones y comprobó los enlaces. En otra sesión de Codex, con el mismo modelo y la misma configuración, se revisaron la redacción y los enlaces. Las traducciones aún no han pasado por una revisión humana.
+
 ### Revisión de la introducción · 2026-12-30
 
 Distinguimos las circunstancias en que alguien habla o escribe del proceso por el que sus palabras quedan registradas.
@@ -253,6 +277,12 @@ Distinguimos los recuentos de dos acontecimientos de una misma encuesta del inte
 <a name="pt-br"></a>
 
 ## Português (Brasil) · Registro da pesquisa
+
+### [Linhas de pesquisa e temas](README.pt-BR.md) · 2026-12-31
+
+A pessoa responsável pela pesquisa organizou o trabalho da Metasociology em quatro linhas de pesquisa. Cada linha pode abranger vários temas.
+
+O OpenAI Codex `gpt-6.3-astra` (`ultra`) editou as cinco versões e verificou os links. Em outra sessão do Codex, com o mesmo modelo e as mesmas configurações, o texto e os links foram revisados. As traduções ainda não passaram por revisão humana.
 
 ### Revisão da introdução · 2026-12-30
 

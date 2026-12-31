@@ -2,7 +2,7 @@
 
 [English](INDEX.md) · [한국어](INDEX.ko.md) · [日本語](INDEX.ja.md) · [Español](INDEX.es.md) · [Português (Brasil)](INDEX.pt-BR.md)
 
-[Words & Conditions](README.pt-BR.md) · [Registro da pesquisa](RESEARCH.md#pt-br)
+Quarta linha de pesquisa · [Words & Conditions](README.pt-BR.md) · [Registro da pesquisa](RESEARCH.md#pt-br)
 
 As três perguntas iniciais (Q01–Q03) surgiram de preocupações com a sociedade contemporânea e a pergunta metodológica (Q04) foi acrescentada posteriormente. A extensão de uma explicação a outros períodos ou ambientes exige evidências específicas. Outras perguntas poderão ser incorporadas.
 

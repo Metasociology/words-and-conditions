@@ -14,9 +14,11 @@
 
 [연구 질문](INDEX.ko.md) · [연구 기록](RESEARCH.md#ko) · [기여 방법](CONTRIBUTING.md#ko) · [인용](CITATION.cff) · [이용 조건](LICENSING.md#ko)
 
-## Metasociology 연구 프로그램 · 4/4
+<a id="metasociology-연구-프로그램--44"></a>
 
-[Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.ko.md) · [wom 문제](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.ko.md)
+## Metasociology의 네 번째 갈래
+
+[Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.ko.md) · [wom 문제](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.ko.md) · [wom-research의 네 꼭지](https://github.com/Metasociology/wom-research/blob/main/INDEX.ko.md)
 
 [wom-research](https://github.com/Metasociology/wom-research/blob/main/README.ko.md) · [wom](https://github.com/Metasociology/wom/blob/main/README.ko.md) · [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.ko.md) · **Words & Conditions**
 

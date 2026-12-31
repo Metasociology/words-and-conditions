@@ -2,7 +2,7 @@
 
 [English](INDEX.md) · [한국어](INDEX.ko.md) · [日本語](INDEX.ja.md) · [Español](INDEX.es.md) · [Português (Brasil)](INDEX.pt-BR.md)
 
-[Words & Conditions](README.md) · [Research record](RESEARCH.md#en)
+Fourth line of research · [Words & Conditions](README.md) · [Research record](RESEARCH.md#en)
 
 The three original questions (Q01–Q03) arose from concerns about contemporary society, and the methodological question (Q04) was added later. Extending an explanation to another period or setting requires separate evidence. Further questions may be added.
 

@@ -2,7 +2,7 @@
 
 [English](INDEX.md) · [한국어](INDEX.ko.md) · [日本語](INDEX.ja.md) · [Español](INDEX.es.md) · [Português (Brasil)](INDEX.pt-BR.md)
 
-[Words & Conditions](README.ja.md) · [研究記録](RESEARCH.md#ja)
+第四の柱 · [Words & Conditions](README.ja.md) · [研究記録](RESEARCH.md#ja)
 
 Q01–Q03は現代社会への問題意識から生まれた当初の三つの問いで、Q04は後から加えた研究方法に関する問いである。他の時代や環境にも同じ説明が当てはまるかは個別に検討する。今後、問いを追加することもできる。
 

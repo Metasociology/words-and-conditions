@@ -2,7 +2,7 @@
 
 [English](INDEX.md) · [한국어](INDEX.ko.md) · [日本語](INDEX.ja.md) · [Español](INDEX.es.md) · [Português (Brasil)](INDEX.pt-BR.md)
 
-[Words & Conditions · 말이 되는 조건](README.ko.md) · [연구 기록](RESEARCH.md#ko)
+네 번째 갈래 · [Words & Conditions · 말이 되는 조건](README.ko.md) · [연구 기록](RESEARCH.md#ko)
 
 Q01–Q03은 현대 사회에 관한 문제의식에서 출발한 최초의 세 질문이고, Q04는 이후에 추가한 연구 방법에 관한 질문이다. 다른 시대와 환경에서 같은 설명이 성립하는지는 별도로 검토한다. 앞으로 질문을 추가할 수 있다.
 
