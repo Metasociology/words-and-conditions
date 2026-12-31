@@ -10,7 +10,9 @@ The three original questions (Q01–Q03) arose from concerns about contemporary 
 
 ## Q01 · Responsibility, punishment and community
 
-How do records capture responsibility, capacity to resist sanctions, punishment received and contributions to a community? How do those records affect subsequent evaluations? We ask whether differences in the ability to resist sanctions affect punishment records when responsibility is comparable.
+We ask how records capture responsibility for an act, the ability to resist sanctions, the punishment a person received and their contributions to the community. How do those records shape later judgments about that person?
+
+Consider people who committed the same offense. Some admit it, some deny it and others stay silent. For people who bear equal responsibility, does the ability to resist sanctions affect what appears in the punishment record?
 
 <a name="q02"></a>
 

@@ -10,7 +10,9 @@ As três perguntas iniciais (Q01–Q03) surgiram de preocupações com a socieda
 
 ## Q01 · Responsabilidade, punição e comunidade
 
-Como se registram a responsabilidade por um ato, a capacidade de resistir a sanções, a punição recebida e as contribuições para a comunidade? Como esses registros afetam avaliações posteriores? Investigamos se, diante de responsabilidades equivalentes, a capacidade de resistir a sanções afeta o registro da punição.
+Examinamos como se registram a responsabilidade de uma pessoa por um ato, a capacidade de resistir a sanções, a punição recebida e as contribuições para a comunidade. Como esses registros influenciam as avaliações posteriores dessa pessoa?
+
+Pensemos em pessoas que cometeram a mesma falta. Algumas a admitem, outras a negam e outras se calam. Quando a responsabilidade é a mesma, a capacidade de resistir a sanções afeta o que fica registrado sobre a punição?
 
 <a name="q02"></a>
 

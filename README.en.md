@@ -4,13 +4,11 @@
 
 ## What Do Humans Say, and Under What Conditions?
 
-*Psychological Mechanisms and Social Environments Shaping Human Expression*
-
 **What gets recorded and what gets left out? How does that depend on what we say and who is listening?**
 
 We ask who said what to whom, under what circumstances, and how those words came to be recorded. Our starting hypothesis is that a person’s psychology and social setting jointly shape what they say and write.
 
-We study records from across human history, including oral accounts and testimony, laws and institutional records, literature, religious texts, historical accounts, news reports and online conversations. How far can these records help us explain human behaviour and social change?
+We study records from across human history, including oral accounts and testimony, laws and institutional records, literature, religious texts, historical accounts, news reports and online conversations. How far can these records help us explain human behavior and social change?
 
 [Research questions](INDEX.md) · [Research record](RESEARCH.md#en) · [Contributing](CONTRIBUTING.md#en) · [Citation](CITATION.cff) · [Licensing](LICENSING.md#en)
 
@@ -18,11 +16,13 @@ We study records from across human history, including oral accounts and testimon
 
 ## Metasociology · Fourth line of research
 
+In the example from the wom problem, two people committed the same offense. Only the one who admitted it was punished. If research findings lead to harsher punishment, who will admit fault, who will deny it and who will stay silent? Their responses can change which incidents enter the record. That takes us back to the assumptions used to interpret punishment records in the first line of research.
+
 [Metasociology](https://github.com/Metasociology) · [The wom problem](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.md) · [Topics in wom-research](https://github.com/Metasociology/wom-research/blob/main/INDEX.md)
 
 [wom-research](https://github.com/Metasociology/wom-research/blob/main/README.md) · [wom](https://github.com/Metasociology/wom/blob/main/README.md) · [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.md) · **Words & Conditions**
 
-[Connections between studies and scope of editorial review](RESEARCH.md#en)
+[Editorial and review record](RESEARCH.md#en)
 
 ## Research plan
 
@@ -50,4 +50,9 @@ The local check covers links across five editions, question IDs and the structur
 
 ## Research record
 
+<details>
+<summary>Writing and reviewing the initial documents</summary>
+
 The researcher chose the name and research direction. OpenAI Codex `gpt-6.3-astra` (`ultra`) prepared the initial documentation in five languages, the index and the checks, and performed self-checks. A supporting session with the same settings proposed English names. Human translation review is pending. A separate OpenAI Codex `gpt-6.3-astra` (`ultra`) session reviewed the initial public candidate’s documents and check procedure.
+
+</details>

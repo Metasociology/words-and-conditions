@@ -6,6 +6,14 @@
 
 ## English · Research record
 
+<a id="en-dec31-edit"></a>
+
+### [How the lines of research fit together](README.md) · 2026-12-31
+
+The example in the README returns to an assumption behind the interpretation of punishment records. Would people be as willing to admit fault if penalties changed? When might they deny it or stay silent?
+
+At the researcher’s request, we give each line its place in the sequence and leave room for more. Anthropic Claude Code `claude-opus-5-6` reviewed the earlier text (reported effort `8`, interface label unknown). OpenAI Codex `gpt-6.3-astra` (`ultra`) edited all five language editions and checked the links. A separate review with the same settings compared key passages and connections between the lines of research.
+
 ### [Topics in wom-research](README.md) · 2026-12-31
 
 The link to the first line of research now names the topic guide without specifying a count, so it applies as the guide grows.
@@ -14,7 +22,7 @@ OpenAI Codex `gpt-6.3-astra` (`ultra`) edited the five language editions and che
 
 ### [Lines of research and topics](README.md) · 2026-12-31
 
-The research lead distinguishes four lines of research within Metasociology. Each line can cover several topics.
+The researcher described the four lines of research then under way at Metasociology. Each line can cover several topics.
 
 OpenAI Codex `gpt-6.3-astra` (`ultra`) edited the five editions and checked the links. A separate Codex session with the same model and settings reviewed the wording and links. The translations have not undergone human review.
 
@@ -22,7 +30,7 @@ OpenAI Codex `gpt-6.3-astra` (`ultra`) edited the five editions and checked the 
 
 The introduction distinguishes the circumstances in which people speak or write from the process by which their words enter the record.
 
-At the research lead’s request, OpenAI Codex `gpt-6.3-astra` (`ultra`) edited, translated and checked the five editions. Anthropic Claude Code `claude-opus-5-6` (effort set to `high`) separately reviewed the revised passages for tone and meaning. This was an editorial review. Research findings are unchanged.
+At the researcher’s request, OpenAI Codex `gpt-6.3-astra` (`ultra`) edited, translated and checked the five editions. Anthropic Claude Code `claude-opus-5-6` (effort set to `high`) separately reviewed the revised passages for tone and meaning. This was an editorial review. Research findings are unchanged.
 
 ### Reading across the four projects · 2026-12-30
 
@@ -32,7 +40,9 @@ Each project opens with a different part of the research question. English is th
 
 OpenAI Codex `gpt-6.3-astra` (`ultra`) contributed to editing, translation, comparison of the five editions and navigation checks in separate sessions. Separate sessions reviewed the copy and links. This edition reports no new empirical results and has had no human translation review.
 
-### [Metasociology research programme](README.md) · 2026-12-30
+<a id="metasociology-research-programme--2026-12-30"></a>
+
+### [Metasociology research program](README.md) · 2026-12-30
 
 Finding a term and defining a concept are separate tasks. We compare definitions, units of analysis and observable indicators across sources to assess when a concept can be measured.
 
@@ -80,6 +90,14 @@ We distinguish the counts for two events in one survey from the conditional rang
 
 ## 한국어 · 연구 기록
 
+<a id="ko-dec31-edit"></a>
+
+### [하나의 문제를 다루는 연구의 갈래](README.ko.md) · 2026-12-31
+
+첫 화면의 사례에서는 처벌 기록을 해석할 때 쓴 가정으로 돌아간다. 처벌이 달라진 뒤에도 사람들은 예전만큼 선뜻 자기 잘못을 인정할까? 어떤 상황에서 부인하거나 침묵할까?
+
+연구자의 요청에 따라 앞으로 갈래가 더 늘어날 수 있도록 각 갈래를 순서로 표시했다. Anthropic Claude Code `claude-opus-5-6`은 개정 전 문안을 검토했다(세션이 보고한 추론값 `8`, 화면의 설정명 미확인). OpenAI Codex `gpt-6.3-astra` (`ultra`)가 다섯 언어의 문안을 다듬고 링크를 확인했다. 같은 설정의 별도 세션이 주요 소개 문구와 갈래 간 연결을 대조했다.
+
 ### [wom-research의 꼭지별 안내](README.ko.md) · 2026-12-31
 
 첫 번째 갈래의 연구 주제가 늘어나도 같은 안내를 이용할 수 있도록 링크 문구에서 꼭지 수를 뺐다.
@@ -88,7 +106,7 @@ OpenAI Codex `gpt-6.3-astra` (`ultra`)가 다섯 언어판을 편집하고 링�
 
 ### [네 갈래와 그 안의 꼭지](README.ko.md) · 2026-12-31
 
-연구자가 정한 위계에 따라 Metasociology의 네 연구를 ‘갈래’로, 한 갈래 안에서 다루는 연구 주제를 ‘꼭지’로 구분한다.
+연구자가 정한 위계에 따라 당시 Metasociology의 네 연구를 ‘갈래’로, 한 갈래 안에서 다루는 연구 주제를 ‘꼭지’로 구분한다.
 
 OpenAI Codex `gpt-6.3-astra` (`ultra`)가 다섯 언어판의 문구와 연결을 정리하고 확인했다. 같은 모델과 설정을 사용한 별도 Codex 세션이 표현과 링크를 대조했다. 사람의 번역 감수는 받지 않았다.
 
@@ -154,6 +172,14 @@ OpenAI Codex `gpt-6.3-astra` · 고문의 한국어 일반 원칙 제안(`ultra`
 
 ## 日本語 · 研究記録
 
+<a id="ja-dec31-edit"></a>
+
+### [研究の柱のつながり](README.ja.md) · 2026-12-31
+
+冒頭の例では、処罰の記録を解釈する際の仮定に立ち返る。罰則が変わった後も人は以前と同じように過ちを認めるのか。どのような場合に否定し、あるいは黙っているのか。
+
+今後も柱が増えることを見込み、研究者の意向に沿って各柱の順序を示した。Anthropic Claude Code `claude-opus-5-6` が改訂前の文面を検討した（セッションが報告した推論設定値は `8`、画面上の設定名は未確認）。OpenAI Codex `gpt-6.3-astra`（`ultra`）が5言語の文面を整え、リンクを確認した。同じ設定の別セッションで主要な記述と柱どうしのつながりを照合した。
+
 ### [wom-researchの研究テーマ](README.ja.md) · 2026-12-31
 
 第一の柱の研究テーマが増えても使えるように、一覧へのリンクから件数を省いた。
@@ -162,7 +188,7 @@ OpenAI Codex `gpt-6.3-astra`（`ultra`）が5言語版を編集し、リンク�
 
 ### [研究の柱と個別のテーマ](README.ja.md) · 2026-12-31
 
-研究責任者の方針に沿って、Metasociologyの研究を四つの柱に分け、各柱の中に研究テーマを位置づけた。
+研究責任者の方針に沿って、当時のMetasociologyの研究を四つの柱に分け、各柱の中に研究テーマを位置づけた。
 
 OpenAI Codex `gpt-6.3-astra`（`ultra`）が5言語の文面を整え、リンクを確認した。同じモデルと設定を使った別のCodexセッションで表現とリンクを点検した。翻訳はまだ人による校閲を受けていない。
 
@@ -228,6 +254,14 @@ OpenAI Codex `gpt-6.3-astra` · 助言担当による一般原則の韓国語案
 
 ## Español · Registro de investigación
 
+<a id="es-dec31-edit"></a>
+
+### [Cómo se relacionan las líneas de investigación](README.es.md) · 2026-12-31
+
+El ejemplo de la portada retoma un supuesto que usamos al interpretar los registros de sanciones. Si cambiaran las sanciones, ¿seguiría la gente admitiendo sus faltas con la misma facilidad? ¿En qué circunstancias las negaría o guardaría silencio?
+
+A petición de quien dirige la investigación, indicamos el orden de las líneas y dejamos abierta la posibilidad de añadir otras. Anthropic Claude Code `claude-opus-5-6` revisó la versión anterior (nivel de razonamiento comunicado por la sesión, `8`, sin confirmar el nombre en la interfaz). OpenAI Codex `gpt-6.3-astra` (`ultra`) editó los textos en los cinco idiomas y comprobó los enlaces. En una revisión aparte, con la misma configuración, se cotejaron pasajes clave y las conexiones entre las líneas de investigación.
+
 ### [Temas de wom-research](README.es.md) · 2026-12-31
 
 El enlace a los temas de la primera línea de investigación ya no indica una cifra fija, para que siga siendo válido a medida que se amplíe el índice.
@@ -236,7 +270,7 @@ OpenAI Codex `gpt-6.3-astra` (`ultra`) editó las cinco versiones y comprobó lo
 
 ### [Líneas de investigación y temas](README.es.md) · 2026-12-31
 
-La persona responsable de la investigación ha organizado el trabajo de Metasociology en cuatro líneas, cada una de las cuales puede abarcar varios temas.
+La persona responsable de la investigación agrupó los estudios que Metasociology tenía entonces en cuatro líneas, cada una de las cuales puede abarcar varios temas.
 
 OpenAI Codex `gpt-6.3-astra` (`ultra`) editó las cinco versiones y comprobó los enlaces. En otra sesión de Codex, con el mismo modelo y la misma configuración, se revisaron la redacción y los enlaces. Las traducciones aún no han pasado por una revisión humana.
 
@@ -302,6 +336,14 @@ Distinguimos los recuentos de dos acontecimientos de una misma encuesta del inte
 
 ## Português (Brasil) · Registro da pesquisa
 
+<a id="pt-br-dec31-edit"></a>
+
+### [Como as linhas de pesquisa se articulam](README.pt-BR.md) · 2026-12-31
+
+O exemplo da página inicial retoma uma premissa usada para interpretar os registros de punição. Se as punições mudassem, as pessoas continuariam a admitir suas faltas com a mesma facilidade? Em que circunstâncias negariam o que fizeram ou ficariam em silêncio?
+
+A pedido de quem conduz a pesquisa, indicamos a ordem das linhas e deixamos espaço para novas linhas. O Claude Code da Anthropic `claude-opus-5-6` revisou o texto anterior (a sessão informou o valor `8` para o esforço de raciocínio, sem confirmação do nome na interface). O Codex da OpenAI `gpt-6.3-astra` (`ultra`) editou as cinco versões e conferiu os links. Uma revisão em separado, com a mesma configuração, comparou os trechos principais e as conexões entre as linhas de pesquisa.
+
 ### [Temas de wom-research](README.pt-BR.md) · 2026-12-31
 
 O link para os temas da primeira linha de pesquisa deixou de indicar um número fixo, para continuar válido à medida que o índice crescer.
@@ -310,7 +352,7 @@ O OpenAI Codex `gpt-6.3-astra` (`ultra`) editou as cinco versões e verificou os
 
 ### [Linhas de pesquisa e temas](README.pt-BR.md) · 2026-12-31
 
-A pessoa responsável pela pesquisa organizou o trabalho da Metasociology em quatro linhas de pesquisa. Cada linha pode abranger vários temas.
+A pessoa responsável pela pesquisa organizou os estudos que a Metasociology conduzia na época em quatro linhas de pesquisa. Cada linha pode abranger vários temas.
 
 O OpenAI Codex `gpt-6.3-astra` (`ultra`) editou as cinco versões e verificou os links. Em outra sessão do Codex, com o mesmo modelo e as mesmas configurações, o texto e os links foram revisados. As traduções ainda não passaram por revisão humana.
 

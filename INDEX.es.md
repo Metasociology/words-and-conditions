@@ -10,7 +10,9 @@ Las tres preguntas iniciales (Q01–Q03) surgieron de inquietudes sobre la socie
 
 ## Q01 · Responsabilidad, castigo y comunidad
 
-¿Cómo se documentan la responsabilidad por un acto, la capacidad de resistirse a una sanción, el castigo recibido y las aportaciones a la comunidad? ¿Cómo influyen esos registros en las evaluaciones posteriores? Examinamos si, a igual responsabilidad, la capacidad de resistirse a una sanción afecta al registro del castigo.
+Examinamos cómo se documentan la responsabilidad de una persona por un acto, la capacidad de resistirse a una sanción, el castigo recibido y las contribuciones a la comunidad. ¿Cómo influyen esos registros en las evaluaciones posteriores de esa persona?
+
+Pensemos en varias personas que cometieron la misma falta. Unas la reconocen, otras la niegan y otras guardan silencio. A igual responsabilidad, ¿influye la capacidad de resistirse a una sanción en lo que queda registrado sobre el castigo?
 
 <a name="q02"></a>
 

@@ -4,8 +4,6 @@
 
 ## ¿Qué dicen los seres humanos y en qué condiciones?
 
-*Mecanismos psicológicos y entornos sociales que configuran la expresión lingüística*
-
 **Según lo que digamos y ante quién lo digamos, ¿qué queda registrado y qué queda fuera?**
 
 Empezamos por averiguar quién dijo qué, a quién, en qué circunstancias y cómo quedaron registradas esas palabras. Partimos de la hipótesis de que tanto la psicología de cada persona como su entorno social influyen en lo que dice y escribe.
@@ -18,11 +16,13 @@ Estudiamos lo que la humanidad ha dejado registrado a lo largo de su historia en
 
 ## Cuarta línea de investigación de Metasociology
 
+En el ejemplo del problema wom, dos personas cometieron la misma falta. Solo recibió una sanción quien la reconoció. Si se endurecen las sanciones a partir de los resultados de una investigación, ¿quién reconocerá su falta, quién la negará y quién guardará silencio? De esas respuestas puede depender qué hechos queden registrados. Esto nos lleva a revisar los supuestos que usamos en la primera línea de investigación para interpretar el registro de sanciones.
+
 [Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.es.md) · [El problema wom](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.es.md) · [Temas de wom-research](https://github.com/Metasociology/wom-research/blob/main/INDEX.es.md)
 
 [wom-research](https://github.com/Metasociology/wom-research/blob/main/README.es.md) · [wom](https://github.com/Metasociology/wom/blob/main/README.es.md) · [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.es.md) · **Words & Conditions**
 
-[Relación entre los estudios y alcance de la revisión editorial](RESEARCH.md#es)
+[Registro de edición y revisión](RESEARCH.md#es)
 
 ## Plan de investigación
 
@@ -50,4 +50,9 @@ La comprobación local abarca los enlaces entre documentos en cinco idiomas, los
 
 ## Registro de investigación
 
+<details>
+<summary>Redacción y revisión de los documentos iniciales</summary>
+
 La persona responsable de la investigación eligió el nombre y la orientación del estudio. OpenAI Codex `gpt-6.3-astra` (`ultra`) elaboró y comprobó la documentación inicial en cinco idiomas, el índice y el código de verificación. Otra sesión con la misma configuración propuso nombres en inglés. La revisión humana de las traducciones está pendiente. Otra sesión de OpenAI Codex `gpt-6.3-astra` (`ultra`) revisó la documentación y las comprobaciones de la primera versión propuesta para publicación.
+
+</details>

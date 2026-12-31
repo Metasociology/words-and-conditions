@@ -4,8 +4,6 @@
 
 ## 人はどのような条件のもとで何を語るのか
 
-*言語表現に作用する心理的メカニズムと社会環境*
-
 **誰の前で何を言うかによって、何が記録に残り、何が抜け落ちるのか？**
 
 まず、誰が誰にどんな状況で語り、その言葉がどのような経緯で記録に残ったのかをたどる。人が何を語り、何を書くかには、本人の心理と社会環境の両方が影響するという仮説から出発する。
@@ -18,11 +16,13 @@
 
 ## Metasociologyの第四の柱
 
+wom問題の例では、同じ過ちを犯した二人のうち、過ちを認めた人だけが罰を受けた。研究を根拠に罰が重くなれば、誰が過ちを認め、誰が否認し、誰が沈黙するだろうか。それによって、どの出来事が記録に残るかも変わりうる。そこで、第一の柱で処罰の記録を読み解く際に置いた仮定を問い直す。
+
 [Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.ja.md) · [wom問題](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.ja.md) · [wom-researchの研究テーマ](https://github.com/Metasociology/wom-research/blob/main/INDEX.ja.md)
 
 [wom-research](https://github.com/Metasociology/wom-research/blob/main/README.ja.md) · [wom](https://github.com/Metasociology/wom/blob/main/README.ja.md) · [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.ja.md) · **Words & Conditions**
 
-[研究間の関係と編集・照合の範囲](RESEARCH.md#ja)
+[編集・検討の記録](RESEARCH.md#ja)
 
 ## 研究計画
 
@@ -35,7 +35,7 @@
 - [Q03 · 発言の評価と道徳的価値の優先順位](INDEX.ja.md#q03)
 - [Q04 · 言及数と回答者数](INDEX.ja.md#q04)
 
-ある調査で二つの出来事への言及を足すと643件になる。回答者数として取り得る範囲は、重複と言及順の扱いによって変わる。 [**少なくとも一方を挙げた人は何人か**](MENTIONS.md#ja) · [検討の範囲](MENTIONS.md#review-ja)
+ある調査で二つの出来事への言及を足すと643件になる。回答者数として取り得る範囲は、重複と言及順の扱いによって変わる。[**少なくとも一方を挙げた人は何人か**](MENTIONS.md#ja) · [検討の範囲](MENTIONS.md#review-ja)
 
 ## 検査
 
@@ -50,4 +50,9 @@ python -I -B tools/check_mentions.py
 
 ## 研究記録
 
-研究者が名称と研究方針を決定した。OpenAI Codex `gpt-6.3-astra`（`ultra`）が初版の文書と五つの言語版、索引、検査コードを作成し、自己点検を行った。同じ設定の補助セッションが英語名の候補を提案した。翻訳は人による校閲を受けていない。 別のOpenAI Codex `gpt-6.3-astra`（`ultra`）セッションが初回公開候補の文書と検査手順を点検した。
+<details>
+<summary>初版の作成と検討</summary>
+
+研究者が名称と研究方針を決定した。OpenAI Codex `gpt-6.3-astra`（`ultra`）が初版の文書と五つの言語版、索引、検査コードを作成し、自己点検を行った。同じ設定の補助セッションが英語名の候補を提案した。翻訳は人による校閲を受けていない。別のOpenAI Codex `gpt-6.3-astra`（`ultra`）セッションが初回公開候補の文書と検査手順を点検した。
+
+</details>

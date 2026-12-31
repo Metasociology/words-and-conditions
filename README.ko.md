@@ -4,8 +4,6 @@
 
 ## 인간은 어떤 조건에서 무엇을 말하는가
 
-*언어적 표현에 작용하는 심리적 기제와 사회적 환경*
-
 **누구 앞에서 어떤 말을 하는지에 따라 무엇이 기록에 남고 무엇이 빠질까?**
 
 누가 누구에게 어떤 상황에서 한 말인지, 그 말이 어떤 과정을 거쳐 기록에 남았는지 살핀다. 사람이 말하고 쓰는 내용에는 개인의 심리와 사회적 환경이 함께 작용한다는 가설에서 출발한다.
@@ -18,11 +16,13 @@
 
 ## Metasociology의 네 번째 갈래
 
+wom 문제의 사례에서는 같은 잘못을 저지른 두 사람 중 잘못을 인정한 사람만 처벌받았다. 연구 결과를 근거로 처벌이 더 무거워지면 누가 잘못을 인정하고, 누가 부인하거나 침묵할까? 사람들이 어떻게 답하느냐에 따라 기록에 남는 사건도 달라질 수 있다. 첫 번째 갈래에서 처벌 기록을 해석할 때 세운 가정도 다시 살펴야 한다.
+
 [Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.ko.md) · [wom 문제](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.ko.md) · [wom-research의 꼭지별 안내](https://github.com/Metasociology/wom-research/blob/main/INDEX.ko.md)
 
 [wom-research](https://github.com/Metasociology/wom-research/blob/main/README.ko.md) · [wom](https://github.com/Metasociology/wom/blob/main/README.ko.md) · [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.ko.md) · **Words & Conditions**
 
-[연구 간 연결과 편집·검토 범위](RESEARCH.md#ko)
+[편집·검토 기록](RESEARCH.md#ko)
 
 ## 연구 계획
 
@@ -50,4 +50,9 @@ python -I -B tools/check_mentions.py
 
 ## 연구 기록
 
+<details>
+<summary>초기 문서 작성과 검토</summary>
+
 연구자가 이름과 연구 방향을 정했다. OpenAI Codex `gpt-6.3-astra` (`ultra`)가 최초 공개 문서와 다섯 언어판, 색인, 검사 코드를 작성하고 자체 점검했다. 같은 설정의 이름 제안 보조 세션이 영문 후보를 제시했다. 사람의 번역 감수는 아직 받지 않았다. 별도 OpenAI Codex `gpt-6.3-astra` (`ultra`) 세션이 초기 공개 후보의 문서와 검사 절차를 검토했다.
+
+</details>
