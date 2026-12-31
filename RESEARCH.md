@@ -6,6 +6,12 @@
 
 ## English · Research record
 
+### [Topics in wom-research](README.md) · 2026-12-31
+
+The link to the first line of research now names the topic guide without specifying a count, so it applies as the guide grows.
+
+OpenAI Codex `gpt-6.3-astra` (`ultra`) edited the five language editions and checked the links. Separate Codex sessions using the same model and setting reviewed the wording and navigation. No human translator reviewed the editions.
+
 ### [Lines of research and topics](README.md) · 2026-12-31
 
 The research lead distinguishes four lines of research within Metasociology. Each line can cover several topics.
@@ -73,6 +79,12 @@ We distinguish the counts for two events in one survey from the conditional rang
 <a name="ko"></a>
 
 ## 한국어 · 연구 기록
+
+### [wom-research의 꼭지별 안내](README.ko.md) · 2026-12-31
+
+첫 번째 갈래의 연구 주제가 늘어나도 같은 안내를 이용할 수 있도록 링크 문구에서 꼭지 수를 뺐다.
+
+OpenAI Codex `gpt-6.3-astra` (`ultra`)가 다섯 언어판을 편집하고 링크를 확인했다. 같은 모델과 설정을 사용한 별도 Codex 세션이 문구와 연결을 대조했다. 사람의 번역 감수는 받지 않았다.
 
 ### [네 갈래와 그 안의 꼭지](README.ko.md) · 2026-12-31
 
@@ -142,6 +154,12 @@ OpenAI Codex `gpt-6.3-astra` · 고문의 한국어 일반 원칙 제안(`ultra`
 
 ## 日本語 · 研究記録
 
+### [wom-researchの研究テーマ](README.ja.md) · 2026-12-31
+
+第一の柱の研究テーマが増えても使えるように、一覧へのリンクから件数を省いた。
+
+OpenAI Codex `gpt-6.3-astra`（`ultra`）が5言語版を編集し、リンクを確認した。同じモデルと設定の別のCodexセッションが表現とリンク先を照合した。翻訳は人による校閲を受けていない。
+
 ### [研究の柱と個別のテーマ](README.ja.md) · 2026-12-31
 
 研究責任者の方針に沿って、Metasociologyの研究を四つの柱に分け、各柱の中に研究テーマを位置づけた。
@@ -210,6 +228,12 @@ OpenAI Codex `gpt-6.3-astra` · 助言担当による一般原則の韓国語案
 
 ## Español · Registro de investigación
 
+### [Temas de wom-research](README.es.md) · 2026-12-31
+
+El enlace a los temas de la primera línea de investigación ya no indica una cifra fija, para que siga siendo válido a medida que se amplíe el índice.
+
+OpenAI Codex `gpt-6.3-astra` (`ultra`) editó las cinco versiones y comprobó los enlaces. Otras sesiones de Codex con el mismo modelo y la misma configuración revisaron la redacción y la navegación. Las traducciones no han pasado por una revisión humana.
+
 ### [Líneas de investigación y temas](README.es.md) · 2026-12-31
 
 La persona responsable de la investigación ha organizado el trabajo de Metasociology en cuatro líneas, cada una de las cuales puede abarcar varios temas.
@@ -277,6 +301,12 @@ Distinguimos los recuentos de dos acontecimientos de una misma encuesta del inte
 <a name="pt-br"></a>
 
 ## Português (Brasil) · Registro da pesquisa
+
+### [Temas de wom-research](README.pt-BR.md) · 2026-12-31
+
+O link para os temas da primeira linha de pesquisa deixou de indicar um número fixo, para continuar válido à medida que o índice crescer.
+
+O OpenAI Codex `gpt-6.3-astra` (`ultra`) editou as cinco versões e verificou os links. Outras sessões do Codex com o mesmo modelo e a mesma configuração revisaram a redação e a navegação. As traduções não passaram por revisão humana.
 
 ### [Linhas de pesquisa e temas](README.pt-BR.md) · 2026-12-31
 
