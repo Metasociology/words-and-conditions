@@ -6,6 +6,14 @@
 
 ## English · Research record
 
+<a id="en-meaning"></a>
+
+### [Who was still there to answer?](README.md) · 2027-01-01
+
+A decline in admissions can have several explanations. Those who stayed may be saying less, or people who used to speak openly may have left. The distinction matters when revisiting the assumptions behind the first reading of the punishment records.
+
+OpenAI Codex Desktop `gpt-6.3-astra` (`ultra`) edited and checked the five editions against the researcher’s comparisons. A separate reviewer using the same configuration checked the revised explanations and translations. The review covered the documentation only.
+
 <a id="en-dec31-edit"></a>
 
 ### [How the lines of research fit together](README.md) · 2026-12-31
@@ -56,7 +64,7 @@ The researcher set the reading order. Separate OpenAI Codex `gpt-6.3-astra` (`ul
 
 A researcher’s experience and intuition can inspire research questions. Private conversations between the researcher and the AI assisting with the research, along with sensitive cases mentioned in those conversations, remain private and are excluded as evidence for research hypotheses. The `private/` rule in `.gitignore` excludes private working records from Git tracking. This setting alone guarantees neither research objectivity nor data security.
 
-To help readers assess how the researcher’s choices influenced the conclusions, we document the research questions and hypotheses, how concepts are defined and operationalized, the criteria for selecting literature and data, the analytical methods and reasons for key decisions, counterexamples, revisions and limitations, and any verification code and review results that can be made public. We disclose AI contributions along with the provider, tool, model, reasoning effort, role and scope of review.
+To help readers assess how the researcher’s choices influenced the conclusions, we document the research questions and hypotheses, how concepts are defined and operationalized, the criteria for selecting literature and data, the analytical methods and reasons for key decisions, counterexamples, revisions and limitations, and any verification code and review results that can be made public. We disclose AI contributions along with the model provider, tool, model, reasoning effort, role and scope of review.
 
 OpenAI Codex `gpt-6.3-astra` · Adviser’s proposal for the general principles in Korean (`ultra`) · Editing and self-checks in five languages (`high`) · Independent review of these documentation changes (`ultra`) · Coordination of verification and publication (`medium`)
 
@@ -89,6 +97,14 @@ We distinguish the counts for two events in one survey from the conditional rang
 <a name="ko"></a>
 
 ## 한국어 · 연구 기록
+
+<a id="ko-meaning"></a>
+
+### [누가 대답할 자리에 남았는가](README.ko.md) · 2027-01-01
+
+잘못을 인정하는 사람이 줄어도 그 이유는 하나로 정해지지 않는다. 남은 사람들이 말을 아끼게 됐는지, 솔직하게 말하던 사람들이 떠났는지에 따라 처음에 처벌 기록을 해석할 때 세운 가정도 다시 살펴야 한다.
+
+연구자가 정한 비교 조건과 다섯 언어의 뜻을 대조했다. OpenAI Codex Desktop `gpt-6.3-astra` (`ultra`)가 문안을 편집하고 자체 점검했다. 같은 설정의 별도 검토자가 변경된 설명과 번역을 확인했다. 이번 검토는 문서에 한정했다.
 
 <a id="ko-dec31-edit"></a>
 
@@ -138,7 +154,7 @@ OpenAI Codex `gpt-6.3-astra` (`ultra`) 세션들이 편집, 초벌 번역, 다�
 
 연구자의 경험과 직관은 질문의 출발점이 될 수 있다. 연구자와 연구를 돕는 AI 사이의 개인적인 대화와 그 대화에서 언급한 민감한 사례는 비공개로 보관하며, 연구 가설을 뒷받침하는 증거로 사용하지 않는다. Git에서는 `.gitignore`의 `private/` 규칙으로 비공개 작업 기록을 추적 대상에서 제외한다. 이 설정만으로 연구의 객관성이나 자료의 보안이 보장되지는 않는다.
 
-독자가 연구자의 선택이 결론에 미친 영향을 검토할 수 있도록 연구 질문과 가설, 개념의 정의와 조작화, 근거 문헌과 자료의 선정 기준, 분석 방법과 주요 결정의 이유, 반례와 수정 내역 및 한계, 공개할 수 있는 검증 코드와 검토 결과를 기록한다. AI의 연구 기여는 제공사·도구·모델·추론 수준·역할·검토 범위와 함께 공개한다.
+독자가 연구자의 선택이 결론에 미친 영향을 검토할 수 있도록 연구 질문과 가설, 개념의 정의와 조작화, 근거 문헌과 자료의 선정 기준, 분석 방법과 주요 결정의 이유, 반례와 수정 내역 및 한계, 공개할 수 있는 검증 코드와 검토 결과를 기록한다. AI의 연구 기여는 AI 모델 제공사·도구·모델·추론 수준·역할·검토 범위와 함께 공개한다.
 
 OpenAI Codex `gpt-6.3-astra` · 고문의 한국어 일반 원칙 제안(`ultra`) · 다섯 언어 편집과 자체검사(`high`) · 이번 문서 변경의 독립 검토(`ultra`) · 검증과 게시 총괄(`medium`)
 
@@ -171,6 +187,14 @@ OpenAI Codex `gpt-6.3-astra` · 고문의 한국어 일반 원칙 제안(`ultra`
 <a name="ja"></a>
 
 ## 日本語 · 研究記録
+
+<a id="ja-meaning"></a>
+
+### [誰がその場に残っていたか](README.ja.md) · 2027-01-01
+
+過ちを認める人が減った理由は一つとは限らない。残った人が口をつぐむようになったのか、率直に話していた人が去ったのか。処罰の記録を最初に読み解いたときの仮定を見直すうえで、この区別が重要になる。
+
+研究者が指定した比較条件をもとに、OpenAI Codex Desktop `gpt-6.3-astra`（`ultra`）が5言語の文面を編集し、自己点検した。同じ設定の別の担当が、変更した説明と翻訳を確認した。今回の検討は文書に限った。
 
 <a id="ja-dec31-edit"></a>
 
@@ -220,7 +244,7 @@ OpenAI Codex `gpt-6.3-astra` (`ultra`)が、編集、翻訳、五言語の照合
 
 研究者の経験や直観は、研究上の問いの出発点になり得る。研究者と研究を支援するAIとの私的な対話や、そこで言及された機微に触れる事例は非公開で保管し、研究仮説を裏付ける証拠には用いない。Gitでは、`.gitignore` の `private/` 規則で非公開の作業記録を追跡対象から除外する。この設定だけで研究の客観性やデータの安全性が保証されるわけではない。
 
-研究者の選択が結論に与えた影響を読者が検討できるよう、研究上の問いと仮説、概念の定義と操作化、根拠とする文献と資料の選定基準、分析方法と主要な決定の理由、反例、修正履歴、限界、公開可能な検証コードと検討結果を記録する。AIの研究への貢献は、提供元、ツール、モデル、推論レベル、役割、検討範囲とともに公開する。
+研究者の選択が結論に与えた影響を読者が検討できるよう、研究上の問いと仮説、概念の定義と操作化、根拠とする文献と資料の選定基準、分析方法と主要な決定の理由、反例、修正履歴、限界、公開可能な検証コードと検討結果を記録する。AIの研究への貢献は、AIモデルの提供元、ツール、モデル、推論レベル、役割、検討範囲とともに公開する。
 
 OpenAI Codex `gpt-6.3-astra` · 助言担当による一般原則の韓国語案の作成（`ultra`）・五つの言語版の編集と自己点検（`high`）・今回の文書変更の独立レビュー（`ultra`）・検証と公開の統括（`medium`）
 
@@ -253,6 +277,14 @@ OpenAI Codex `gpt-6.3-astra` · 助言担当による一般原則の韓国語案
 <a name="es"></a>
 
 ## Español · Registro de investigación
+
+<a id="es-meaning"></a>
+
+### [Quién seguía allí para responder](README.es.md) · 2027-01-01
+
+Si menos personas admiten sus faltas, puede que quienes se quedaron digan menos o que se hayan marchado quienes hablaban con franqueza. Esta distinción importa al revisar los supuestos con que se interpretó el registro de sanciones.
+
+OpenAI Codex Desktop `gpt-6.3-astra` (`ultra`) editó y comprobó las cinco versiones a partir de las comparaciones que planteó el investigador. Una segunda instancia con la misma configuración revisó las explicaciones y las traducciones modificadas. La revisión se limitó a la documentación.
 
 <a id="es-dec31-edit"></a>
 
@@ -302,7 +334,7 @@ La persona responsable de la investigación fijó el orden de lectura. Distintas
 
 La experiencia y la intuición de quien investiga pueden dar origen a preguntas de investigación. Las conversaciones privadas con la IA que asiste en la investigación y los casos sensibles mencionados en ellas se conservan de forma confidencial y no se utilizan como evidencia a favor de las hipótesis. La regla `private/` de `.gitignore` excluye los registros privados de trabajo del seguimiento de Git. Esta configuración por sí sola no garantiza la objetividad de la investigación ni la seguridad de los datos.
 
-Para que se pueda examinar cómo influyeron en las conclusiones las decisiones de quien investiga, se documentan las preguntas e hipótesis, la definición y operacionalización de los conceptos, los criterios de selección de la bibliografía y los datos, los métodos de análisis y los motivos de las decisiones principales, los contraejemplos, el historial de modificaciones y las limitaciones, así como el código de verificación y los resultados de la revisión que puedan publicarse. Se hacen públicas las contribuciones de la IA y se especifican el proveedor, la herramienta, el modelo, el nivel de razonamiento, la función y el alcance de la revisión.
+Para que se pueda examinar cómo influyeron en las conclusiones las decisiones de quien investiga, se documentan las preguntas e hipótesis, la definición y operacionalización de los conceptos, los criterios de selección de la bibliografía y los datos, los métodos de análisis y los motivos de las decisiones principales, los contraejemplos, el historial de modificaciones y las limitaciones, así como el código de verificación y los resultados de la revisión que puedan publicarse. Se hacen públicas las contribuciones de la IA y se especifican el proveedor del modelo, la herramienta, el modelo, el nivel de razonamiento, la función y el alcance de la revisión.
 
 OpenAI Codex `gpt-6.3-astra` · Asesoramiento y propuesta de principios generales en coreano (`ultra`) · Edición y comprobación propia en cinco idiomas (`high`) · Revisión independiente de estos cambios en la documentación (`ultra`) · Coordinación de la verificación y la publicación (`medium`)
 
@@ -335,6 +367,14 @@ Distinguimos los recuentos de dos acontecimientos de una misma encuesta del inte
 <a name="pt-br"></a>
 
 ## Português (Brasil) · Registro da pesquisa
+
+<a id="pt-br-meaning"></a>
+
+### [Quem ainda estava lá para responder](README.pt-BR.md) · 2027-01-01
+
+Se menos pessoas admitem suas faltas, talvez quem ficou fale menos ou quem costumava falar com franqueza tenha ido embora. A distinção importa ao rever as premissas usadas para interpretar os registros de punições.
+
+OpenAI Codex Desktop `gpt-6.3-astra` (`ultra`) editou e conferiu as cinco versões com base nas comparações propostas pelo pesquisador. Outra instância com a mesma configuração revisou as explicações e as traduções alteradas. A revisão se limitou à documentação.
 
 <a id="pt-br-dec31-edit"></a>
 
@@ -384,7 +424,7 @@ A pessoa responsável pela pesquisa definiu a ordem de leitura. Sessões distint
 
 A experiência e a intuição de quem pesquisa podem dar origem a perguntas de pesquisa. As conversas privadas com a IA que auxilia na pesquisa e os casos sensíveis mencionados nessas conversas são mantidos em sigilo e não são usados como evidência em favor das hipóteses. A regra `private/` do arquivo `.gitignore` exclui os registros privados de trabalho do rastreamento pelo Git. Essa configuração, por si só, não garante a objetividade da pesquisa nem a segurança dos dados.
 
-Para que os leitores possam avaliar como as escolhas de quem pesquisa influenciaram as conclusões, registramos as perguntas e hipóteses, a definição e a operacionalização dos conceitos, os critérios de seleção da literatura e dos dados, os métodos de análise e os motivos das principais decisões, os contraexemplos, o histórico de alterações, as limitações, o código de verificação e os resultados de revisão que podem ser divulgados. Divulgamos as contribuições da IA com a identificação do fornecedor, da ferramenta, do modelo, do nível de raciocínio, da função e do escopo da revisão.
+Para que os leitores possam avaliar como as escolhas de quem pesquisa influenciaram as conclusões, registramos as perguntas e hipóteses, a definição e a operacionalização dos conceitos, os critérios de seleção da literatura e dos dados, os métodos de análise e os motivos das principais decisões, os contraexemplos, o histórico de alterações, as limitações, o código de verificação e os resultados de revisão que podem ser divulgados. Divulgamos as contribuições da IA com a identificação do provedor do modelo, da ferramenta, do modelo, do nível de raciocínio, da função e do escopo da revisão.
 
 OpenAI Codex `gpt-6.3-astra` · Assessoria e proposta dos princípios gerais em coreano (`ultra`) · Edição e autoverificação em cinco idiomas (`high`) · Revisão independente destas alterações na documentação (`ultra`) · Coordenação da verificação e da publicação (`medium`)
 

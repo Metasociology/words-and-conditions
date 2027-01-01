@@ -16,7 +16,9 @@
 
 ## Metasociology의 네 번째 갈래
 
-wom 문제의 사례에서는 같은 잘못을 저지른 두 사람 중 잘못을 인정한 사람만 처벌받았다. 연구 결과를 근거로 처벌이 더 무거워지면 누가 잘못을 인정하고, 누가 부인하거나 침묵할까? 사람들이 어떻게 답하느냐에 따라 기록에 남는 사건도 달라질 수 있다. 첫 번째 갈래에서 처벌 기록을 해석할 때 세운 가정도 다시 살펴야 한다.
+wom 문제의 사례에서는 같은 잘못을 저지른 두 사람 중 잘못을 인정한 사람만 처벌받았다. 연구 결과를 근거로 처벌이 더 무거워지면 누가 잘못을 인정하고, 누가 부인하거나 침묵할까? 사람들이 어떻게 답하느냐에 따라 기록에 남는 사건도 달라질 수 있다.
+
+잘못을 인정하는 사람이 줄었다고 하자. 남아 있는 사람들이 전보다 말을 아끼게 됐을 수도 있고, 잘못을 기꺼이 인정하던 사람들이 공동체를 떠났을 수도 있다. 누가 남았고 그들의 말이 어떻게 달라졌는지 살피면, 첫 번째 갈래에서 처벌 기록을 해석할 때 세운 가정을 다시 검토할 수 있다. 사람들은 정말 예전만큼 자기 잘못을 인정할까?
 
 [Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.ko.md) · [wom 문제](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.ko.md) · [wom-research의 꼭지별 안내](https://github.com/Metasociology/wom-research/blob/main/INDEX.ko.md)
 

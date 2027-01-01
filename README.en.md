@@ -16,7 +16,9 @@ We study records from across human history, including oral accounts and testimon
 
 ## Metasociology · Fourth line of research
 
-In the example from the wom problem, two people committed the same offense. Only the one who admitted it was punished. If research findings lead to harsher punishment, who will admit fault, who will deny it and who will stay silent? Their responses can change which incidents enter the record. That takes us back to the assumptions used to interpret punishment records in the first line of research.
+In the example from the wom problem, two people committed the same offense. Only the one who admitted it was punished. If research findings lead to harsher punishment, who will admit fault, who will deny it and who will stay silent? Their responses can change which incidents enter the record.
+
+Suppose fewer people admit fault. Those who stayed may now say less, or those who readily admitted their mistakes may have left. By studying who stayed and how their accounts changed, we can revisit an assumption from the first line of research. Are people really as likely as before to admit fault?
 
 [Metasociology](https://github.com/Metasociology) · [The wom problem](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.md) · [Topics in wom-research](https://github.com/Metasociology/wom-research/blob/main/INDEX.md)
 

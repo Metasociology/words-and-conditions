@@ -16,7 +16,9 @@ Estudamos o que a humanidade registrou ao longo da história em relatos orais e 
 
 ## Quarta linha de pesquisa da Metasociology
 
-No exemplo do problema wom, duas pessoas cometeram a mesma falta. Só quem a admitiu recebeu uma punição. Se as punições se tornarem mais severas com base nos resultados de uma pesquisa, quem vai admitir a falta, quem vai negá-la e quem vai se calar? O que fica registrado pode variar conforme a resposta de cada pessoa. Isso nos leva a rever as premissas usadas na primeira linha de pesquisa para interpretar os registros de punições.
+No exemplo do problema wom, duas pessoas cometeram a mesma falta. Só quem a admitiu recebeu uma punição. Se as punições se tornarem mais severas com base nos resultados de uma pesquisa, quem vai admitir a falta, quem vai negá-la e quem vai se calar? O que fica registrado pode variar conforme a resposta de cada pessoa.
+
+Suponha que menos pessoas admitam suas faltas. Talvez quem ficou fale menos, ou talvez tenham ido embora as pessoas que antes admitiam os próprios erros sem hesitar. Ao investigar quem ficou e como mudou o que essas pessoas dizem, podemos rever uma premissa da primeira linha de pesquisa. Será que a probabilidade de uma pessoa admitir a própria falta continua a mesma?
 
 [Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.pt-BR.md) · [O problema wom](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.pt-BR.md) · [Temas de wom-research](https://github.com/Metasociology/wom-research/blob/main/INDEX.pt-BR.md)
 

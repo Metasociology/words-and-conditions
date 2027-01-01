@@ -16,7 +16,9 @@ Estudiamos lo que la humanidad ha dejado registrado a lo largo de su historia en
 
 ## Cuarta línea de investigación de Metasociology
 
-En el ejemplo del problema wom, dos personas cometieron la misma falta. Solo recibió una sanción quien la reconoció. Si se endurecen las sanciones a partir de los resultados de una investigación, ¿quién reconocerá su falta, quién la negará y quién guardará silencio? De esas respuestas puede depender qué hechos queden registrados. Esto nos lleva a revisar los supuestos que usamos en la primera línea de investigación para interpretar el registro de sanciones.
+En el ejemplo del problema wom, dos personas cometieron la misma falta. Solo recibió una sanción quien la reconoció. Si se endurecen las sanciones a partir de los resultados de una investigación, ¿quién reconocerá su falta, quién la negará y quién guardará silencio? De esas respuestas puede depender qué hechos queden registrados.
+
+Supongamos que ahora menos personas admiten sus faltas. Puede que quienes se quedaron se muestren más reservados o que se hayan marchado quienes antes reconocían sus faltas sin reparos. Al estudiar quién se quedó y cómo cambió lo que decía, podemos revisar un supuesto de la primera línea de investigación. ¿De verdad sigue siendo igual de probable que una persona admita su falta?
 
 [Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.es.md) · [El problema wom](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.es.md) · [Temas de wom-research](https://github.com/Metasociology/wom-research/blob/main/INDEX.es.md)
 

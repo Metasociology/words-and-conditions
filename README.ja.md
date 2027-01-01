@@ -16,7 +16,9 @@
 
 ## Metasociologyの第四の柱
 
-wom問題の例では、同じ過ちを犯した二人のうち、過ちを認めた人だけが罰を受けた。研究を根拠に罰が重くなれば、誰が過ちを認め、誰が否認し、誰が沈黙するだろうか。それによって、どの出来事が記録に残るかも変わりうる。そこで、第一の柱で処罰の記録を読み解く際に置いた仮定を問い直す。
+wom問題の例では、同じ過ちを犯した二人のうち、過ちを認めた人だけが罰を受けた。研究を根拠に罰が重くなれば、誰が過ちを認め、誰が否認し、誰が沈黙するだろうか。それによって、どの出来事が記録に残るかも変わりうる。
+
+過ちを認める人が減ったとしよう。残った人たちが以前より口をつぐむようになったのかもしれない。素直に過ちを認めていた人たちが共同体を去ったのかもしれない。誰が残り、その人たちの発言がどう変わったかを調べると、第一の柱で処罰の記録を読み解く際に置いた仮定を問い直すことができる。人が自分の過ちを認める確率は、本当に以前と変わらないのだろうか。
 
 [Metasociology](https://github.com/Metasociology/.github/blob/main/profile/README.ja.md) · [wom問題](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.ja.md) · [wom-researchの研究テーマ](https://github.com/Metasociology/wom-research/blob/main/INDEX.ja.md)
 
